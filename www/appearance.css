@@ -1,0 +1,150 @@
+/* Shared by the Shiny shell and the browser-only workspace. */
+:root {
+  --paper:#f2ede6;
+  --ink:#233c49;
+  --muted:#49606a;
+  --green:#25d366;
+  --pine:#11664e;
+  --line:#d2ddd9;
+  --radius:10px;
+  --shadow:0 2px 6px #243d4710;
+}
+body {background:var(--paper);color:var(--ink);font:16px/1.56 Lato,system-ui,sans-serif}
+h1,h2,h3 {color:var(--ink);font-weight:700;line-height:1.2;letter-spacing:-.02em;
+  text-wrap:balance;overflow-wrap:anywhere;margin:0 0 .65em}
+h1 {font-size:clamp(26px,2.4vw,36px)}
+h2 {font-size:clamp(23px,2vw,28px)}
+h3 {font-size:21px}
+p {margin:0 0 1em;text-wrap:pretty}
+a,a:focus,a:hover {color:var(--pine)}
+:focus-visible {outline:3px solid #197764;outline-offset:3px}
+.form-control,.selectize-input,.btn,.modal-content {border-radius:8px}
+.form-control,.selectize-input {border:1px solid #afbfbc;box-shadow:none;color:var(--ink)}
+.form-control:focus,.selectize-input.focus {border-color:var(--pine);box-shadow:0 0 0 3px #14876422}
+.form-control::placeholder {color:#5d6e74}
+.btn {font-size:15px;line-height:1.4;padding:11px 16px;font-weight:700;transition:background-color .15s}
+.btn-default {background:#405c66;border-color:#405c66;color:white}
+.btn-default:hover,.btn-default:focus {background:#28434e;border-color:#28434e;color:white}
+.btn.btn-continue,#auth-go_auth {background:var(--green);border:1px solid #20bd60;color:#103728;
+  padding:12px 22px;box-shadow:var(--shadow);white-space:normal;max-width:100%}
+.btn.btn-continue:hover,#auth-go_auth:hover {background:#1fc35e}
+.btn.btn-continue:disabled {background:#ccdcd2;border-color:#ccdcd2;color:#385748;opacity:1}
+.cd-card,main .well,.panel-auth .panel {
+  background:#f9fbfa;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.cd-card {width:100%;max-width:800px;margin:0 auto;padding:clamp(16px,3vw,32px);
+  font-size:16px;overflow-wrap:anywhere}
+.step-title {display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.step-title :is(h1,h2,h3) {text-align:left;font-size:clamp(21px,3vw,25px);margin:0;min-width:0}
+.step-marker {display:grid;place-items:center;font-weight:700;flex:none;width:32px;height:32px;
+  border-radius:50%;background:var(--pine);color:white;font-size:17px}
+.step-marker i {font-size:15px;margin:0}
+#overview section,.cd-card > .step-title:not(:first-child),#choose > ol > li + li {
+  margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
+/* Replace shinymanager's fixed spacers and one-third Bootstrap column. */
+body:has(.panel-auth) {background:var(--paper)}
+#auth-auth-mod.panel-auth {display:flex;flex-direction:column;overflow-y:auto;
+  padding:24px 16px;background:var(--paper)}
+#auth-auth-mod > br,#auth-auth-mod > div:empty:not(.row),
+#auth-auth-mod .panel-body > br,#auth-container-btn-ok > br {display:none}
+#auth-auth-mod > .row {flex:none;width:100%;max-width:440px;margin:auto}
+#auth-auth-mod > .row > .col-sm-4 {float:none;width:100%;margin:0;padding:0}
+.panel-auth .panel {margin:0;border-top:5px solid var(--green)}
+.panel-auth .panel-body {padding:clamp(20px,4vw,32px);background:transparent;border-radius:inherit}
+#auth-shinymanager-auth-head {margin:0 0 24px;font-size:24px}
+#auth-user_input .form-group {margin-bottom:18px}
+#auth-user_input .form-control {font-size:16px;min-height:46px}
+#auth-container-btn-ok {padding-top:4px}
+#auth-result_auth .alert {margin:18px 0 0}
+.panel-auth .alert-danger,#status.error {
+  max-width:760px;margin:0 auto 16px;padding:14px 16px 14px 48px;
+  background:#fff5df url("images/notice-warning.svg") no-repeat 15px 15px / 21px 21px;
+  border:1px solid #e8cc93;border-radius:12px;color:#704408;
+  font-size:15px;line-height:1.55;text-align:left;overflow-wrap:anywhere}
+.panel-auth .alert-danger .fa,.panel-auth .alert-danger .fas {display:none}
+#auth-go_auth {width:100%}
+.navbar.navbar-default {background:var(--green);border:0;border-radius:0;margin:0 -15px 20px}
+.navbar > .container-fluid {display:flex;align-items:center;padding:0 clamp(14px,3vw,42px);gap:20px}
+.navbar > .container-fluid::before,.navbar > .container-fluid::after {display:none}
+.navbar .navbar-header,.navbar .navbar-header .navbar-brand {margin:0;padding:0;height:auto}
+.navbar .navbar-brand img {display:block}
+.navbar #ChatDashboard {display:flex;align-items:center;margin:0;flex:1}
+.navbar #ChatDashboard>li:last-child {margin-left:auto}
+.navbar #ChatDashboard>li>a {color:#093e2a;font-weight:700;line-height:24px;padding:18px 4px}
+.navbar #ChatDashboard>li>a:hover {background:transparent;color:#06251b}
+.navbar #ChatDashboard>li.active>a {color:#092d21;background:transparent;box-shadow:inset 0 -3px #104b38}
+#imprint {max-width:560px;margin:clamp(24px,6vh,64px) auto}
+#imprint address {line-height:1.75;margin:18px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+#imprint address::first-line {font-weight:700}
+#workspace {display:block;width:100%;height:calc(100vh - 82px);height:calc(100dvh - 82px);border:0}
+#overview {margin:clamp(20px,3vw,36px) auto 48px;line-height:1.62}
+#overview p {margin-bottom:12px}
+#overview li {padding-left:4px;margin:6px 0}
+#overview ul {padding-left:21px}
+#overview li::marker {color:var(--pine)}
+#overview #IntroCheck {margin-top:8px}
+#overview p,#identify > p,#review .well > p,#results .well > p {
+  text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+#choose details a {text-decoration:underline}
+#overview a {text-decoration:underline}
+@media(max-width:767px) {
+  .navbar > .container-fluid {gap:12px}
+  .navbar #ChatDashboard>li>a {font-size:14px}
+  #overview {line-height:1.55}
+}
+@media(max-width:359px) {
+  .navbar #ChatDashboard>li>a {font-size:13px}
+}
+
+/* Study dashboard */
+#cd-admin > header {margin:0 -15px;background:var(--green);padding:12px clamp(16px,4vw,64px)}
+#cd-admin .admin-brand,#cd-admin .admin-heading {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#cd-admin .admin-heading {justify-content:space-between}
+#cd-admin .admin-brand img {width:36px;height:36px}
+#cd-admin h1 {margin:0;font-size:23px;color:#093e2a}
+#cd-admin .btn {padding:8px 14px;font-size:14px}
+#cd-admin header .btn {margin:2px 0 2px 8px;background:#fff;color:var(--pine);border-color:transparent}
+#cd-admin header a.btn {background:#104b38;color:white}
+#cd-admin header #resetMonitoring {color:#963411;border-color:#963411}
+#cd-admin main {max-width:1280px;margin:0 auto 80px}
+#cd-admin .admin-time {color:var(--muted);font-size:14px;text-align:right;margin:14px 0 6px}
+#cd-admin .nav-tabs {border-color:#b9cbc4}
+#cd-admin .nav-tabs a {font-weight:700;color:var(--pine);padding:11px 16px;border-radius:10px 10px 0 0}
+#cd-admin .nav-tabs .active a {background:#f9fbfa;color:var(--ink);border-color:#b9cbc4 #b9cbc4 transparent}
+#cd-admin .cd-card {max-width:none;padding:clamp(16px,2vw,24px);min-width:0}
+#cd-admin .admin-cards {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+#cd-admin .admin-cards .cd-card {display:flex;flex-direction:column;justify-content:space-between;
+  padding:15px 20px;font-size:15px;font-weight:700;color:var(--muted)}
+#cd-admin .admin-cards strong {font-size:clamp(22px,2vw,30px);color:var(--pine);font-variant-numeric:tabular-nums}
+#cd-admin .admin-cards .cd-card:nth-child(4),#cd-admin .admin-cards .cd-card:nth-child(5) {background:#e2f4ec;border-color:#accfc0}
+#cd-admin h2 {font-size:23px}
+#cd-admin .admin-controls {display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+#cd-admin .admin-controls .form-group {width:auto;min-width:130px;margin:0}
+#cd-admin .admin-controls .shiny-date-range-input {max-width:330px}
+#cd-admin .admin-controls .form-control {font-size:15px;padding:8px}
+#cd-admin .admin-controls .checkbox {margin-bottom:10px}
+#cd-admin #adminMetrics {width:100%;margin:12px 0 18px}
+#cd-admin #adminMetrics label {margin:3px 16px 3px 0;font-size:15px}
+#cd-admin .admin-charts {display:grid;grid-template-columns:minmax(0,1.8fr) minmax(295px,1fr);
+  gap:24px;padding-top:20px;border-top:1px solid var(--line)}
+#cd-admin .admin-charts p,#cd-admin .admin-note {color:var(--muted);font-size:14px;margin:12px 0}
+#cd-admin .admin-track {height:10px;border-radius:6px;background:#deebe6;margin:6px 0 16px}
+#cd-admin .admin-track div {background:var(--pine);height:100%;border-radius:inherit}
+#cd-admin .admin-duplicates {margin:18px 0 8px;font-size:19px}
+#cd-admin .admin-table {margin:18px 0;overflow:hidden}
+#cd-admin .admin-table h2 {margin:0}
+#cd-admin .admin-table .admin-heading {margin-bottom:18px}
+#cd-admin .admin-table .datatables {font-size:14px;overflow-wrap:normal}
+#cd-admin table.dataTable th {background:#e4efeb;white-space:nowrap}
+#cd-admin table.dataTable td {white-space:nowrap;max-width:420px;overflow:auto}
+#cd-admin .dataTables_wrapper input,#cd-admin .dataTables_wrapper select {border:1px solid #afbfbc;border-radius:6px;padding:6px}
+@media(max-width:850px) {
+  #cd-admin .admin-charts {grid-template-columns:minmax(0,1fr)}
+  #cd-admin .admin-cards {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #cd-admin .nav-tabs a {padding:9px;font-size:14px}
+}
+@media(max-width:500px) {
+  #cd-admin .admin-cards .cd-card {padding:10px;font-size:13px}
+  #cd-admin .admin-cards strong {font-size:19px}
+  #cd-admin .admin-controls .form-group {flex:1 1 100%;max-width:100%}
+  #cd-admin header .btn {margin:3px;padding:7px 9px}
+}

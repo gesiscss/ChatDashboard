@@ -1,0 +1,603 @@
+Package: backports
+Version: 1.5.1
+Depends: R (>= 3.0.0)
+License: GPL-2 | GPL-3
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-12 16:29:34 UTC;
+        unix
+MD5sum: a42352c3977e6158b09a56d982874c82
+
+Package: base64enc
+Version: 0.1-6
+Depends: R (>= 2.9.0)
+License: GPL-2 | GPL-3
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-12 16:39:51 UTC;
+        unix
+MD5sum: d5093b50096872598e6acc3c5d56b184
+
+Package: bslib
+Version: 0.12.0
+Depends: R (>= 2.10)
+Imports: base64enc, cachem, fastmap (>= 1.1.1), grDevices, htmltools
+        (>= 0.5.8), jquerylib (>= 0.1.3), jsonlite, lifecycle, memoise
+        (>= 2.0.1), mime, rlang, sass (>= 0.4.9)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-10-09 14:34:13 UTC; unix
+MD5sum: 62ab705afc29df026e3932edd9fd9d38
+
+Package: cachem
+Version: 1.1.0
+Imports: rlang, fastmap (>= 1.2.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-12 18:59:26 UTC;
+        unix
+MD5sum: 154f936625f5e30ad6e65b6a0e25fd03
+
+Package: checkmate
+Version: 2.3.4
+Depends: R (>= 3.0.0)
+Imports: backports (>= 1.1.0), utils
+License: BSD_3_clause + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-12 19:51:59 UTC;
+        unix
+MD5sum: cb958bf76cc22b3e6c23b7f07213bc78
+
+Package: cli
+Version: 3.6.6
+Depends: R (>= 3.4)
+Imports: utils
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-12 20:13:34 UTC;
+        unix
+MD5sum: 9969e89a653cbd6adab0f2272549f629
+
+Package: colorspace
+Version: 2.1-4
+Depends: R (>= 3.0.0), methods
+Imports: graphics, grDevices, stats
+License: BSD_3_clause + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-10-09 15:22:54 UTC;
+        unix
+MD5sum: dac08c7deef05bffbf068dfb77e0f6cf
+
+Package: commonmark
+Version: 2.0.0
+License: BSD_2_clause + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-12 20:58:12 UTC;
+        unix
+MD5sum: 8e42303d3f5f86751dba9da1f71b900a
+
+Package: curl
+Version: 8.0.0
+Depends: R (>= 3.0.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-10-13 10:36:56 UTC;
+        unix
+MD5sum: 6d7a1050c3f147426ad2845b12a814c8
+
+Package: data.table
+Version: 1.18.6.1
+Depends: R (>= 3.4.0)
+Imports: methods
+License: MPL-2.0 | file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-10-09 15:59:41 UTC;
+        unix
+MD5sum: 721dcdc909555a9697efa874013cbbd9
+
+Package: digest
+Version: 0.6.39
+Depends: R (>= 3.3.0)
+Imports: utils
+License: GPL (>= 2)
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-12 23:29:34 UTC;
+        unix
+MD5sum: dd041ecb4440c3188d8f7e7b4e411aa1
+
+Package: dplyr
+Version: 1.2.1
+Depends: R (>= 4.1.0)
+Imports: cli (>= 3.6.2), generics, glue (>= 1.3.2), lifecycle (>=
+        1.0.5), magrittr (>= 1.5), methods, pillar (>= 1.9.0), R6,
+        rlang (>= 1.1.7), tibble (>= 3.2.0), tidyselect (>= 1.2.0),
+        utils, vctrs (>= 0.7.1)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 00:01:17 UTC;
+        unix
+MD5sum: 743bd7ab74a190fe3a5c63b8b054fade
+
+Package: evaluate
+Version: 1.0.5
+Depends: R (>= 3.6.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 02:04:08 UTC; unix
+MD5sum: a2512b26c925426eda02cfa33fe3170e
+
+Package: farver
+Version: 2.1.2
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 02:35:54 UTC;
+        unix
+MD5sum: d4d2197542b63048e6d99dcefef59a43
+
+Package: fastmap
+Version: 1.2.0
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 02:44:27 UTC;
+        unix
+MD5sum: c82b9058e1ff5341c0b08275e3d4946f
+
+Package: fontawesome
+Version: 0.5.3
+Depends: R (>= 3.3.0)
+Imports: rlang (>= 1.0.6), htmltools (>= 0.5.1.1)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 03:44:39 UTC; unix
+MD5sum: a493310db58199378ddc337d19a9dabd
+
+Package: fs
+Version: 2.1.0
+Depends: R (>= 4.1)
+Imports: methods
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 04:05:40 UTC;
+        unix
+MD5sum: d8960842a51fa7819e77e1cc177be9ae
+
+Package: generics
+Version: 0.1.4
+Depends: R (>= 3.6)
+Imports: methods
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 04:47:17 UTC; unix
+MD5sum: 218be80e8ad1725dfe54cb3c3412d23b
+
+Package: ggplot2
+Version: 4.0.3
+Depends: R (>= 4.1)
+Imports: cli, grDevices, grid, gtable (>= 0.3.6), isoband, lifecycle (>
+        1.0.1), rlang (>= 1.1.0), S7, scales (>= 1.4.0), stats, vctrs
+        (>= 0.6.0), withr (>= 2.5.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 05:28:23 UTC; unix
+MD5sum: 853c8cabb5f13906af19a92c26210247
+
+Package: ggwordcloud
+Version: 0.6.2
+Depends: R (>= 3.5.0), ggplot2 (>= 3.0.0)
+Imports: grid, gridtext, Rcpp, scales (>= 1.0.0), colorspace, png
+LinkingTo: Rcpp
+License: GPL-3
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 05:39:17 UTC;
+        unix
+MD5sum: 122f1d24e89a58b4e64c13e398528e9a
+
+Package: glue
+Version: 1.8.1
+Depends: R (>= 4.1)
+Imports: methods
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 06:00:42 UTC;
+        unix
+MD5sum: 4e61fadc9bdd09c8b66fe9b1f8532127
+
+Package: gridtext
+Version: 0.1.6
+Depends: R (>= 3.5)
+Imports: curl, grid, grDevices, markdown, rlang, Rcpp, png, jpeg,
+        stringr, xml2
+LinkingTo: Rcpp
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 06:38:20 UTC;
+        unix
+MD5sum: fc6b9dba653a87f0f1d47f2e67c87571
+
+Package: gtable
+Version: 0.3.6
+Depends: R (>= 4.0)
+Imports: cli, glue, grid, lifecycle, rlang (>= 1.1.0), stats
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 06:49:40 UTC; unix
+MD5sum: e7fbf6603a3ff216ddcf38249bfaf3b4
+
+Package: highr
+Version: 0.12
+Depends: R (>= 3.3.0)
+Imports: xfun (>= 0.18)
+License: GPL
+Built: R 4.6.0; ; 2026-05-13 07:35:50 UTC; unix
+MD5sum: e99608d3cf6075e29c6ce2139d2b226e
+
+Package: htmltools
+Version: 0.5.9
+Depends: R (>= 2.14.1)
+Imports: base64enc, digest, fastmap (>= 1.1.0), grDevices, rlang (>=
+        1.0.0), utils
+License: GPL (>= 2)
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 07:55:04 UTC;
+        unix
+MD5sum: 074ba05bcbee88007e97a21573b42acd
+
+Package: htmlwidgets
+Version: 1.6.4
+Imports: grDevices, htmltools (>= 0.5.7), jsonlite (>= 0.9.16), knitr
+        (>= 1.8), rmarkdown, yaml
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 07:55:11 UTC; unix
+MD5sum: 26385444206c43d4f233802f4f942ba2
+
+Package: isoband
+Version: 0.3.0
+Imports: cli, grid, rlang, utils
+LinkingTo: cpp11
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 09:19:24 UTC;
+        unix
+MD5sum: b622cf2a0d972e4e9d867e360a484692
+
+Package: jpeg
+Version: 0.1-11
+Depends: R (>= 2.9.0)
+License: GPL-2 | GPL-3
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 09:42:34 UTC;
+        unix
+MD5sum: 988f2916993b849cc5ed43c6820e04ac
+
+Package: jquerylib
+Version: 0.1.4
+Imports: htmltools
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 09:43:41 UTC; unix
+MD5sum: 62e6d390bc44e7a5eb0ec6bdcef02c29
+
+Package: jsonlite
+Version: 2.0.0
+Depends: methods
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 09:48:20 UTC;
+        unix
+MD5sum: 4c4a5b39fdf8d03ea1d194080827352e
+
+Package: knitr
+Version: 1.52
+Depends: R (>= 3.6.0)
+Imports: evaluate (>= 0.15), highr (>= 0.11), methods, tools, xfun (>=
+        0.52), yaml (>= 2.1.19)
+License: GPL
+Built: R 4.6.0; ; 2026-10-10 05:14:11 UTC; unix
+MD5sum: 81d8d086076f1ea11ad24f449508ca70
+
+Package: labeling
+Version: 0.4.3
+Imports: stats, graphics
+License: MIT + file LICENSE | Unlimited
+Built: R 4.6.0; ; 2026-05-13 10:18:30 UTC; unix
+MD5sum: 8716cde95fcede366579cc56d8952769
+
+Package: lifecycle
+Version: 1.0.5
+Depends: R (>= 3.6)
+Imports: cli (>= 3.4.0), rlang (>= 1.1.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 10:59:31 UTC; unix
+MD5sum: 56e8354c9d8473374c6139f2ed97be80
+
+Package: litedown
+Version: 0.11
+Depends: R (>= 3.2.0)
+Imports: utils, commonmark (>= 2.0.0), xfun (>= 0.55)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-10-10 07:52:46 UTC; unix
+MD5sum: 78d2cdca3e24c2c7c288121f1c5c057f
+
+Package: lubridate
+Version: 1.9.5
+Depends: methods, R (>= 3.2)
+Imports: generics, timechange (>= 0.4.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 11:45:55 UTC;
+        unix
+MD5sum: dbf5e00753ade39ed5ef8c4cee87b810
+
+Package: magrittr
+Version: 2.0.5
+Depends: R (>= 3.4.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 11:55:50 UTC;
+        unix
+MD5sum: b8de5e142ae82a1e9ebdcc8cc60bc885
+
+Package: markdown
+Version: 2.0
+Depends: R (>= 2.11.1)
+Imports: utils, xfun, litedown (>= 0.6)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 12:13:18 UTC; unix
+MD5sum: fe1f8d2c072e912df485e24ffd4e99a3
+
+Package: memoise
+Version: 2.0.1
+Imports: rlang (>= 0.4.10), cachem
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 12:58:59 UTC; unix
+MD5sum: d82cce8a0b0e283d380bcd226f9ebcb9
+
+Package: mime
+Version: 0.13
+Imports: tools
+License: GPL
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 13:43:32 UTC;
+        unix
+MD5sum: b5704733cf224d10f6c922aa3472e7ea
+
+Package: pillar
+Version: 1.11.1
+Imports: cli (>= 2.3.0), glue, lifecycle, rlang (>= 1.0.2), utf8 (>=
+        1.1.0), utils, vctrs (>= 0.5.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 19:27:56 UTC; unix
+MD5sum: 8f3914dfbf8e31befcb5be91e82bb7b0
+
+Package: pkgconfig
+Version: 2.0.3
+Imports: utils
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 19:32:25 UTC; unix
+MD5sum: d4c1433142b2533b9243ec4b41e45505
+
+Package: png
+Version: 0.1-8
+Depends: R (>= 2.9.0)
+License: GPL-2 | GPL-3
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-10-12 12:49:09 UTC;
+        unix
+MD5sum: 2ee0963c41bab33fe0ca6c7260bf4969
+
+Package: qdapRegex
+Version: 0.7.10
+Depends: R (>= 3.5.0)
+Imports: stringi (>= 0.5-5)
+License: GPL-2
+Built: R 4.6.0; ; 2026-05-13 21:25:12 UTC; unix
+MD5sum: 804e65ff2a84c2c0e74c0794d496bd67
+
+Package: R6
+Version: 2.6.1
+Depends: R (>= 3.6)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-13 22:00:12 UTC; unix
+MD5sum: 2e7090562ea49b1d39c450c6377b6977
+
+Package: ragg
+Version: 1.5.2
+Imports: systemfonts (>= 1.0.3), textshaping (>= 0.3.0)
+LinkingTo: systemfonts, textshaping
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 22:07:30 UTC;
+        unix
+MD5sum: c6579b4afba726c3ed40b9f173d3009d
+
+Package: rappdirs
+Version: 0.3.4
+Depends: R (>= 4.1)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-13 22:20:25 UTC;
+        unix
+MD5sum: 48c8ae4dd0ece9a7e927d7668c070d6a
+
+Package: RColorBrewer
+Version: 1.1-3
+Depends: R (>= 2.0.0)
+License: Apache License 2.0
+Built: R 4.6.0; ; 2026-05-13 22:52:51 UTC; unix
+MD5sum: 504f10e0d20f54951e847f0b5d53e145
+
+Package: Rcpp
+Version: 1.1.2
+Depends: R (>= 3.5.0)
+Imports: methods, utils
+License: GPL (>= 2)
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-10-11 03:48:28 UTC;
+        unix
+MD5sum: 8bd684a7371ad3ee690e210fce82c219
+
+Package: rlang
+Version: 1.3.0
+Depends: R (>= 4.0.0)
+Imports: utils
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-10-11 05:07:19 UTC;
+        unix
+MD5sum: a758fe02ecac28000732930e4d7fd69c
+
+Package: rmarkdown
+Version: 2.32
+Depends: R (>= 3.0)
+Imports: bslib (>= 0.2.5.1), evaluate (>= 0.13), fontawesome (>=
+        0.5.0), htmltools (>= 0.5.1), jquerylib, jsonlite, knitr (>=
+        1.50), methods, tinytex (>= 0.31), tools, utils, xfun (>=
+        0.36), yaml (>= 2.1.19)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-10-11 05:29:17 UTC; unix
+MD5sum: 9d46fc88914728f1408d88242ab5dc7d
+
+Package: S7
+Version: 0.2.2
+Depends: R (>= 3.5.0)
+Imports: utils
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-14 02:35:52 UTC;
+        unix
+MD5sum: d5ae73c0b21af2b5fba3fd0be60007a7
+
+Package: sass
+Version: 0.4.10.9000
+Imports: fs (>= 1.2.4), rlang (>= 0.4.10), htmltools (>= 0.5.1), R6,
+        rappdirs
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-10-12 14:03:54 UTC;
+        unix
+MD5sum: 234ad625aec1615335194e2ca409d9e9
+
+Package: scales
+Version: 1.4.0
+Depends: R (>= 4.1)
+Imports: cli, farver (>= 2.0.3), glue, labeling, lifecycle, R6,
+        RColorBrewer, rlang (>= 1.1.0), viridisLite
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-14 02:57:52 UTC; unix
+MD5sum: c6a768d2e66ef32d1933e7f2541240a2
+
+Package: SnowballC
+Version: 0.7.1
+License: BSD_3_clause + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-14 05:20:54 UTC;
+        unix
+MD5sum: dcc7cf4f7efc5913ec83e51823728efc
+
+Package: stringi
+Version: 1.8.9
+Depends: R (>= 3.4)
+Imports: tools, utils, stats
+License: file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-10-11 19:25:31 UTC;
+        unix
+MD5sum: c219f03eaa536d54881626a39aacc54a
+
+Package: stringr
+Version: 1.6.0
+Depends: R (>= 4.1.0)
+Imports: cli, glue (>= 1.6.1), lifecycle (>= 1.0.3), magrittr, rlang
+        (>= 1.0.0), stringi (>= 1.5.3), vctrs (>= 0.4.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-14 07:14:55 UTC; unix
+MD5sum: b291c4a51e4742f58ca3d8111557661f
+
+Package: systemfonts
+Version: 1.3.2
+Depends: R (>= 3.2.0)
+Imports: base64enc, grid, jsonlite, lifecycle, tools, utils
+LinkingTo: cpp11 (>= 0.2.1)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-14 07:55:07 UTC;
+        unix
+MD5sum: 6566b1df98842043d7b7e40a9de68301
+
+Package: textshaping
+Version: 1.0.5
+Depends: R (>= 3.2.0)
+Imports: lifecycle, stats, stringi, systemfonts (>= 1.3.0), utils
+LinkingTo: cpp11 (>= 0.2.1), systemfonts (>= 1.0.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-14 08:36:20 UTC;
+        unix
+MD5sum: bec52268ac71179e7a1369e7e9284dd7
+
+Package: tibble
+Version: 3.3.1
+Depends: R (>= 3.4.0)
+Imports: cli, lifecycle (>= 1.0.0), magrittr, methods, pillar (>=
+        1.8.1), pkgconfig, rlang (>= 1.0.2), utils, vctrs (>= 0.5.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-14 08:46:36 UTC;
+        unix
+MD5sum: 2158baadd4be00f1e9b7daafd1f46ee3
+
+Package: tidyselect
+Version: 1.2.1
+Depends: R (>= 3.4)
+Imports: cli (>= 3.3.0), glue (>= 1.3.0), lifecycle (>= 1.0.3), rlang
+        (>= 1.0.4), vctrs (>= 0.5.2), withr
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-14 08:59:59 UTC; unix
+MD5sum: 420fa2dbdf489ac69846156133226212
+
+Package: timechange
+Version: 0.4.0
+Depends: R (>= 3.3)
+LinkingTo: cpp11 (>= 0.2.7)
+License: GPL (>= 3)
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-14 09:06:28 UTC;
+        unix
+MD5sum: 14a5e0b920a4b7ddfc2e6940a56829a3
+
+Package: tinytex
+Version: 0.61
+Imports: xfun (>= 0.48)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-10-12 02:30:58 UTC; unix
+MD5sum: 1cb09dc0bade36e38d0a38cc92ba5661
+
+Package: tokenizers
+Version: 0.3.0
+Depends: R (>= 3.1.3)
+Imports: stringi (>= 1.0.1), Rcpp (>= 0.12.3), SnowballC (>= 0.5.1)
+LinkingTo: Rcpp
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-14 09:22:00 UTC;
+        unix
+MD5sum: 9d0435e6fca7f313b6798bff10cddbb1
+
+Package: utf8
+Version: 1.2.6
+Depends: R (>= 2.10)
+License: Apache License (== 2.0) | file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-14 10:44:55 UTC;
+        unix
+MD5sum: 5bfeac36a8dfb027caf5a2457f4c83f8
+
+Package: vctrs
+Version: 0.7.3
+Depends: R (>= 4.0.0)
+Imports: cli (>= 3.4.0), glue, lifecycle (>= 1.0.3), rlang (>= 1.1.7)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-14 10:58:38 UTC;
+        unix
+MD5sum: 0987e2b4d65141176b517116bbf51b20
+
+Package: viridisLite
+Version: 0.4.3
+Depends: R (>= 2.10)
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-14 11:12:30 UTC; unix
+MD5sum: 83445396fcda8e37120348484c244f63
+
+Package: visNetwork
+Version: 2.1.4
+Depends: R (>= 3.0)
+Imports: htmlwidgets, htmltools, jsonlite, magrittr, utils, methods,
+        grDevices, stats
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-05-14 11:15:21 UTC; unix
+MD5sum: cb0a4a053a44500daf6b9b4260ef7d94
+
+Package: withr
+Version: 3.0.3
+Depends: R (>= 3.6.0)
+Imports: graphics, grDevices
+License: MIT + file LICENSE
+Built: R 4.6.0; ; 2026-10-12 03:20:22 UTC; unix
+MD5sum: b9d1f008c66332e986372b51ff5ded77
+
+Package: xfun
+Version: 0.61
+Depends: R (>= 3.2.0)
+Imports: grDevices, stats, tools
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-10-12 03:25:57 UTC;
+        unix
+MD5sum: 940a2109cb11acf10a942d78e425ee07
+
+Package: xml2
+Version: 1.6.0
+Depends: R (>= 3.6.0)
+Imports: cli, methods, rlang (>= 1.1.0)
+License: MIT + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-10-12 03:26:50 UTC;
+        unix
+MD5sum: d0a6208e139cc0d45256b51f6dc8dd18
+
+Package: yaml
+Version: 2.3.12
+License: BSD_3_clause + file LICENSE
+Built: R 4.6.0; wasm32-unknown-emscripten; 2026-05-14 12:25:44 UTC;
+        unix
+MD5sum: 91a473f8da540bf8ab9ab563ad3a88be

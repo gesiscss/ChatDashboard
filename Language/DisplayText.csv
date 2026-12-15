@@ -1,0 +1,352 @@
+,Script_position,German,English
+1,NA,Ihre Daten werden anonymisiert und vorverarbeitet. Dies kann bis zu 2 Minuten in Anspruch nehmen. Bitte schließen Sie dieses Browserfenster nicht.,Your data will be anonymized and pre-processed. This process may take up to 2 minutes. Please do not close this browser window.
+2,NA,Ihre persönliche Datenauswertung wird vorbereitet. Dies kann einige Minuten in Anspruch nehmen. Bitte schließen Sie dieses Browserfenster nicht.,Your personal data analysis is being prepared. This process may take several minutes. Please do not close this browser window.
+3,NA,Überblick,Overview
+4,NA,<h1 align='center'>Analysieren Sie Ihren eigenen WhatsApp-Chat!</h1>,<h1 align='center'>Analyze your own WhatsApp chat!</h1>
+5,NA,Vielen Dank für Ihre Teilnahme an unserer Studie!,Thank you for taking part in our study!
+6,NA,"Hier haben Sie die Möglichkeit, einen eigenen WhatsApp-Chat zu analysieren und ausgewählte Kommunikationsdaten für die Forschung zu spenden. Wir begleiten Sie Schritt für Schritt durch den Export, die Verarbeitung und die Auswahl Ihrer Daten.","Here you can analyze one of your WhatsApp chats and donate selected communication data for research. We’ll guide you through exporting your chat, processing it and choosing which data to share."
+7,NA,"Im Anschluss erhalten Sie eine interaktive Auswertung Ihres Chats. Erfahren Sie beispielsweise, wer die meisten Nachrichten schreibt, welche Emojis besonders häufig verwendet werden und wie schnell Sie einander antworten.","You’ll then see an interactive analysis of your chat. Find out who sends the most messages, which emojis you use most often and how quickly you reply to each other."
+8,NA,<h1 align='center'>Wie werden meine Daten geschützt?</h1>,<h1 align='center'>How is my data protected?</h1>
+9,NA,"<p><strong>Ihre Privatsphäre ist uns wichtig.</strong> Die gesamte Verarbeitung Ihres Chatverlaufs findet lokal in Ihrem Browser auf Ihrem eigenen Computer oder Smartphone statt.</p><p>Ihre persönlichen Nachrichten, Bilder, Videos, Sprachnachrichten, Dokumente, Kontaktdaten und Telefonnummern verlassen im Rahmen der Datenspende zu keinem Zeitpunkt Ihr Gerät. Auch die Forschenden haben keinen Zugriff auf diese Inhalte.</p><p>Bereits auf Ihrem Gerät werden Namen durch neutrale Pseudonyme ersetzt. Die Zuordnung dieser Pseudonyme zu den tatsächlichen Namen wird nicht übertragen und bleibt ausschließlich auf Ihrem Gerät.</p><p>Erst nach Ihrer ausdrücklichen Zustimmung werden die ausgewählten Daten auf Ihrem Gerät verschlüsselt und in dieser Form übertragen und gespeichert. Die Forschenden erhalten ausschließlich Zugriff auf die von Ihnen freigegebenen, anonymisierten Kommunikationsdaten.</p>","<p><strong>Your privacy matters to us.</strong> Your browser processes your entire chat locally on your own computer or smartphone.</p><p>Your personal messages, photos, videos, voice messages, documents, contact details and phone numbers never leave your device during the donation process. Researchers have no access to this content.</p><p>Names are replaced with neutral pseudonyms on your device. The link between these pseudonyms and real names stays on your device and is never transmitted.</p><p>Only after you explicitly agree does your device encrypt the data you selected. The data stays encrypted during transfer and storage. Researchers can access only the anonymized communication data you agreed to share.</p>"
+10,NA,<h1 align='center'>Wie werden gespendete Daten genutzt?</h1>,<h1 align='center'>How is donated data used?</h1>
+11,NA,"<p>Mit Ihrer Datenspende unterstützen Sie die wissenschaftliche Erforschung digitaler Kommunikation. Beispielsweise können anhand der gespendeten Daten folgende Fragen untersucht werden:</p><ul><li>Welche Rolle spielt Instant Messaging für soziale Beziehungen?</li><li>Wie unterscheiden sich die Kommunikationsgewohnheiten verschiedener Personen?</li><li>Welche Rolle spielen Emojis, Antwortzeiten und die Länge von Nachrichten in der zwischenmenschlichen Kommunikation?</li></ul><p>Die Ergebnisse können in wissenschaftlichen Fachzeitschriften veröffentlicht und auf Konferenzen vorgestellt werden. Um die Überprüfbarkeit wissenschaftlicher Ergebnisse sowie weiterführende Forschung zu ermöglichen, können entsprechend anonymisierte Forschungsdaten auch anderen Forschenden zur Verfügung gestellt werden.</p>","<p>Your donation supports research into digital communication. Researchers can use donated data to explore questions such as these:</p><ul><li>What role does instant messaging play in social relationships?</li><li>How do communication habits differ from person to person?</li><li>What role do emojis, response times and message length play in how we communicate with each other?</li></ul><p>Researchers may publish their findings in scientific journals and present them at conferences. They may also share anonymized research data with other researchers so they can verify the findings and conduct further research.</p>"
+12,NA,<h1 align='center'>Informierte Einwilligung</h1>,<h1 align='center'>Informed consent</h1>
+13,NA,"<p>Ein Chat enthält auch Informationen über das Kommunikationsverhalten anderer Personen. Daher ist es wichtig, dass alle Beteiligten über die Datenspende informiert sind und dieser zustimmen.</p><p>Mit einem Klick auf „Ich stimme zu“ bestätigen Sie, dass Sie das Einverständnis aller Chatbeteiligten eingeholt haben. Zu diesem Zeitpunkt werden noch keine Daten gespendet.</p>","<p>A chat also reveals how other people communicate. That’s why everyone in the chat needs to know about the donation and agree to it.</p><p>By clicking “I agree”, you confirm that you have obtained consent from everyone in the chat. No data is donated at this stage.</p>"
+14,NA,Ich stimme zu,I agree
+15,NA,Chat auswählen,Select chat
+16,NA,Datei auswählen,Select file
+17,NA,Hochladen des Chatverlaufs,Upload chat log
+18,NA,Wählen Sie die TXT- oder ZIP-Datei aus. ZIP-Dateien müssen Sie nicht entpacken.,"Select the TXT or ZIP file. If it’s a ZIP file, you can leave it compressed."
+19,NA,Mit „Datei verarbeiten“ öffnen Sie den Chat in Ihrem Browser. Dabei spenden Sie noch keine Daten.,Select “Process file” to open the chat in your browser. No data is donated at this stage.
+20,NA,Datei auswählen,Select file
+21,NA,Datei verarbeiten,Process file
+22,NA,<h1>Chat exportieren</h1>,<h1>Export your chat</h1>
+23,NA,Haben Sie Ihren Chat bereits exportiert? Dann können Sie die Datei direkt auswählen.,Already exported your chat? You can select the file now.
+24,NA,"Wählen Sie „Ohne Medien“, damit WhatsApp nur den Chatverlauf exportiert. Bilder, Videos und Sprachnachrichten werden für die Auswertung nicht benötigt.","Choose “Without media” to export only the chat history. Photos, videos and voice messages aren’t needed for the analysis."
+25,NA,,
+26,NA,<a href='https://faq.whatsapp.com/1180414079177245/?cms_platform=android&amp;locale=de_DE' target='_blank' rel='noopener noreferrer'>Export von WhatsApp Chatverläufen unter Android</a>,<a href='https://faq.whatsapp.com/1180414079177245/?cms_platform=android&amp;locale=en_US' target='_blank' rel='noopener noreferrer'>Exporting WhatsApp Chat History on Android</a>
+27,NA,<a href='https://faq.whatsapp.com/1180414079177245/?cms_platform=iphone&amp;locale=de_DE' target='_blank' rel='noopener noreferrer'>Export von WhatsApp Chatverläufen unter iOS</a>,<a href='https://faq.whatsapp.com/1180414079177245/?cms_platform=iphone&amp;locale=en_US' target='_blank' rel='noopener noreferrer'>Exporting WhatsApp Chat History on iOS</a>
+28,NA,Daten erkunden,Explore Data
+29,NA,Daten auswählen,Select Data
+30,NA,,
+31,NA,<b>Ausgegraute Spalten können nicht gespendet werden und werden in jedem Fall automatisch von der Spende ausgeschlossen.</b>,<b>Grayed-out columns cannot be donated and are always automatically excluded from your donation.</b>
+32,NA,Spalten auswählen,Select columns
+33,NA,"Wählen Sie im Menü aus, welche Spalten die Tabelle anzeigen soll.",Use the menu to choose which columns appear in the table.
+34,NA,Spalten auswählen:,Select columns:
+35,NA,Sichtbare Spalten,Visible columns
+36,NA,Zeilen ausschließen,Exclude rows
+37,NA,"Markieren Sie die Zeilen, die Sie nicht spenden möchten, und wählen Sie „Markierte Zeilen ausschließen“. Die Suche ändert nur die Ansicht.",Select the rows you don’t want to donate and choose “Exclude selected rows”. Searching only changes what you see.
+38,NA,Markierte Zeilen ausschließen,Exclude selected rows
+39,NA,Alle Zeilen wiederherstellen,Restore all rows
+40,NA,Daten spenden,Donate data
+41,NA,Im nächsten Schritt prüfen Sie Ihre Auswahl. Erst nach Ihrer Bestätigung wird die vollständig anonymisierte Spende verschlüsselt übertragen. Anschließend sehen Sie Ihre Auswertung in Ihrem eigenen Browser. Diese ist nur für Sie einsehbar.,"In the next step, you’ll review your selection. Only after you confirm will your fully anonymized donation be transmitted in encrypted form. You’ll then see your results in your own browser. Only you can view them."
+42,NA,Auswahl prüfen,Review selection
+43,NA,Ihre Auswahl für die Datenspende,Your selection for data donation
+44,NA,Auswahl herunterladen,Download selection
+45,NA,Alle Daten herunterladen,Download all data
+46,NA,Ergebnisse,Results
+47,NA,Nachrichten,Messages
+48,NA,Darstellungseinstellungen,Display settings
+49,NA,,
+50,NA,Absender auswählen,Select senders
+51,NA,"Wählen Sie die Personen aus, deren Ergebnisse Sie vergleichen möchten. Die Diagramme aktualisieren sich automatisch.",Select the people whose results you want to compare. The charts update automatically.
+52,NA,Chat hochladen um Senderliste zu sehen,Upload chat log to see List of senders
+53,NA,Zeitraum auswählen,Select a date range
+54,NA,,
+55,NA,Zeitfenster,Time window
+56,NA,bis,until
+57,NA,Nachrichten und Wörter,Messages and words
+58,NA,Diese Auswertung ist ausschließlich für Sie sichtbar. Alle Berechnungen erfolgen lokal in Ihrem Browser.,Only you can see this analysis. All calculations run locally in your browser.
+59,NA,Wörter im Zeitverlauf,Words over time
+60,NA,Links,Links
+61,NA,,
+62,NA,"Chat log hochladen, um eine Liste der Absender anzuzeigen",Upload chat log to see List of Senders
+63,NA,Mindesthäufigkeit auswählen,Select minimum frequency
+64,NA,"Legen Sie fest, wie häufig eine Person Links zu derselben Domain geteilt haben muss, damit die Domain im Balkendiagramm erscheint.
+
+Werden zu wenige Ergebnisse angezeigt, reduzieren Sie den Wert. Bei unübersichtlichen Ergebnissen erhöhen Sie ihn.","Set the minimum number of links a person must have shared from the same domain for that domain to appear in the bar chart.
+
+Lower the value if you see too few results. Raise it if the chart looks crowded."
+65,NA,Geteilte Links,Shared links
+66,NA,Smilies,Smilies
+67,NA,,
+68,NA,"Legen Sie fest, wie häufig ein Smiley pro Person mindestens verwendet worden sein muss, damit er im Balkendiagramm erscheint.
+
+Werden zu wenige Ergebnisse angezeigt, reduzieren Sie den Wert. Bei unübersichtlichen Ergebnissen erhöhen Sie ihn.","Set the minimum number of times a person must have used a smiley for it to appear in the bar chart.
+
+Lower the value if you see too few results. Raise it if the chart looks crowded."
+69,NA,Verwendete Smilies,Smileys used
+70,NA,Emoji,Emoji
+71,NA,,
+72,NA,"Legen Sie fest, wie häufig ein Emoji pro Person mindestens verwendet worden sein muss, damit es im Balkendiagramm erscheint.
+
+Werden zu wenige Ergebnisse angezeigt, reduzieren Sie den Wert. Bei unübersichtlichen Ergebnissen erhöhen Sie ihn.","Set the minimum number of times a person must have used an emoji for it to appear in the bar chart.
+
+Lower the value if you see too few results. Raise it if the chart looks crowded."
+73,NA,Verwendete Emojis,Emojis used
+74,NA,Antwortzeiten,Reply times
+75,NA,,
+76,NA,Impressum,Impressum
+77,NA,"Vorname Nachname, <br>
+Institution, <br>
+Adresszeile 1, <br>
+Adresszeile 2, <br>
+Korrespondenz-E-Mail","Firstname Lastname, <br>
+                                                            Institution, <br>
+                                                            Adressline 1, <br>
+                                                            Adressline 2, <br>
+                                                            correspondence email"
+78,NA,,
+79,NA,,
+80,NA,,
+81,NA,Ihre Datenspende bestätigen,Confirm your data donation
+82,NA,Jetzt spenden,Donate now
+83,NA,Zurück zur Datenauswahl,Back to data selection
+84,NA,Ihre Auswahl,Your selection
+85,NA,Automatisch ausgeschlossen,Automatically excluded
+86,NA,Zusätzliche Informationen,Additional information
+87,NA,Eigene Person auswählen,Identify yourself in the chat
+88,NA,spender_button,donor_button
+89,NA,Weiter,Next
+90,NA,"Bitte wählen Sie das Pseudonym aus, das ihrem eigenen Namen entspricht. Damit können wir ihr Chatverhalten anonym mit Ihren Umfrageergebnissen verknüpfen.",Please select the name you used to send messages in this chat. This helps us distinguish your messages from those of other participants.
+91,NA,Eigene Person auswählen,Identify yourself in the chat
+92,NA,Technische Probleme,Technical issues
+93,NA,Dauert zu lange,Takes too long
+94,NA,Datenschutzbedenken,Privacy concerns
+95,NA,Prozess zu kompliziert,Process too complicated
+96,NA,"Anderer Grund, nämlich:","Other reason, namely:"
+97,NA,Wollen sie die Teilnahme abbrechen?,Do you want to cancel your participation?
+98,NA,"Sie können die Teilnahme an der Datenspende jederzeit abbrechen. Es würde uns allerdings sehr helfen, wenn Sie eine Frage dazu beantworten würden warum Sie sich doch gegen eine Spende entschieden haben.","You can stop participating in the data donation at any time. However, it would really help us if you could answer one question about why you decided against donating."
+99,NA,Ich breche die Teilnahme aus folgenden Gründen ab:,I am ending my participation for the following reasons:
+100,NA,Teilnahme fortführen,Continue participation
+101,NA,Teilnahme abbrechen,Cancel participation
+106,receipt,"Vielen Dank! Ihre verschlüsselte Spende wurde gespeichert.","Thank you! Your encrypted donation was saved."
+107,filePlaceholder,Keine Datei ausgewählt,No file selected
+108,freeText,Freitext,Free text
+109,android,Android,Android
+110,iphone,iPhone,iPhone
+111,column.DateTime,Zeit,Timestamp
+112,column.Sender,Absender,Sender
+113,column.Sender_anon,Absender_anonym,Sender_anonymized
+114,column.Message,Nachricht,Message
+115,column.Flat,Nachricht_vereinfacht,Message_simplified
+116,column.TokVec,Worte,Message_words
+117,column.URL,Links,Links
+118,column.URL_anon,Links_anonym,Links_anonymized
+119,column.Media,Medien,Media
+120,column.Media_anon,Medien_anonym,Media_anonymized
+121,column.Location,Standorte,Locations
+122,column.Location_anon,Standorte_anonym,Locations_anonymized
+123,column.Emoji,Emoji,Emoji
+124,column.EmojiDescriptions,Emoji_beschreibung,Emoji_description
+125,column.Smilies,Smilies,Smilies
+126,column.SystemMessage,System_info,System_messages
+127,column.TokCount,Wortanzahl,Word_count
+128,column.Mentions,Erwähnungen,Mentions
+129,column.Mentions_anon,Erwähnungen (anonymisiert),Mentions anonymized
+130,column.TimeOrder,Nummerierung_zeit,Time_order
+131,column.DisplayOrder,Nummerierung_anzeige,Display_order
+132,find,Name oder Pseudonym suchen,Find a name or alias
+133,remaining,Verbleibende Zeilen,Remaining rows
+134,marked,Markiert,Selected
+135,resolve,Bitte schließen Sie markierte Zeilen aus oder heben Sie die Markierung auf.,Exclude the selected rows or deselect them to continue.
+136,noColumns,Bitte wählen Sie mindestens eine spendbare Spalte.,Select at least one column eligible for donation.
+137,rows,{0} Zeilen mit folgenden Informationen:,{0} rows containing the following information:
+138,encrypted,Mit Ihrer Bestätigung wird Ihre Datenspende verschlüsselt übertragen und gespeichert. Anschließend erhalten Sie Ihre persönliche Auswertung.,"Once you confirm, your donation will be transferred and stored in encrypted form. You’ll then see your personal analysis."
+139,plots,Ihre Auswertung wird ausschließlich auf Ihrem Gerät erstellt. Es werden keine Chatdaten übertragen.,Your analysis runs entirely on your device. No chat data is transmitted.
+140,metadata,"Teilnahme-ID, eigenes Pseudonym, Verarbeitungszeitpunkt, Zeitzone, Sprache und erkanntes Betriebssystem. Bei mehrdeutigen Datumsangaben in gespendeten Zeitstempeln speichern wir auch die betroffenen Zeilennummern und die beiden möglichen Datumsformate.","Participant ID, your pseudonym, processing time, time zone, language and detected operating system. If donated timestamps contain ambiguous dates, we also save the affected row numbers and both possible date formats."
+141,unavailable,Kein öffentlicher Schlüssel eingerichtet. Spenden sind deaktiviert.,Donations are disabled because no public key is configured.
+142,demo,Lokale Analyse ohne Spende,Local analysis without donation
+143,loading,Ihre Daten werden lokal in ihrem Browser verarbeitet,Loading the local R environment…
+144,failed,Verarbeitung fehlgeschlagen. Bitte prüfen Sie die Datei oder schließen Sie den Chat und versuchen Sie es erneut.,Processing failed. Check the export or close the chat and retry.
+145,initError,Lokales R konnte nicht geladen werden. Die Datei wurde nicht übertragen.,Local R could not load. The file was not uploaded.
+146,empty,Keine Teilnehmenden nach der Einwilligungsprüfung.,No participants remain after consent filtering.
+147,fileError,Bitte TXT oder ZIP bis {maxFileMiB} MiB wählen.,Choose a nonempty TXT or ZIP up to {maxFileMiB} MiB.
+148,donateError,Ihre Datenspende wurde nicht gespeichert. Sie können es erneut versuchen.,Your donation was not saved. You can try again.
+149,plotError,Keine Grafik verfügbar. Bitte prüfen Sie Filter und Datenmenge.,Chart unavailable. Check your filters and available data.
+150,secure,Bitte HTTPS und einen aktuellen Browser verwenden.,Please use HTTPS and a modern browser.
+151,table.search,Suchen:,Search:
+152,table.lengthMenu,_MENU_ Einträge anzeigen,Show _MENU_ entries
+153,table.info,_START_ bis _END_ von _TOTAL_ Einträgen,Showing _START_ to _END_ of _TOTAL_ entries
+154,table.infoEmpty,Keine Einträge,Showing 0 to 0 of 0 entries
+155,table.infoFiltered,(gefiltert aus _MAX_ Einträgen),(filtered from _MAX_ total entries)
+156,table.emptyTable,Keine Daten verfügbar,No data available in table
+157,table.zeroRecords,Keine passenden Einträge gefunden,No matching records found
+158,table.previous,Zurück,Previous
+159,table.next,Nächste,Next
+160,table.first,Erste,First
+161,table.last,Letzte,Last
+162,columnCount,{0} von {1} Spalten,{0} of {1} columns
+163,plot.to,bis,to
+164,plot.Sunday,So,Sunday
+165,plot.Monday,Mo,Monday
+166,plot.Tuesday,Di,Tuesday
+167,plot.Wednesday,Mi,Wednesday
+168,plot.Thursday,Do,Thursday
+169,plot.Friday,Fr,Friday
+170,plot.Saturday,Sa,Saturday
+171,plot.sender,Absender,Sender
+172,plot.messages.bar,Nachrichten nach Absender,Messages by sender
+173,plot.messages,Nachrichten,Messages
+174,plot.tokens.cumsum,Wörter (kumuliert),Cumulative tokens
+175,plot.tokens,Wörter,Tokens
+176,plot.time.heatmap,Wörter nach Wochentag und Uhrzeit,Tokens by Weekday and Hour
+177,plot.time,Wörter,Number of Tokens
+178,plot.links.cumsum,Links (kumuliert),Cumulative number of Links sent
+179,plot.links.heatmap,Links nach Wochentag und Uhrzeit,Links by Weekday and Hour
+180,plot.links.splitbar,Links nach Absender,Links by sender
+181,plot.smilies.cumsum,Smilies (kumuliert),Cumulative number of Smilies sent
+182,plot.smilies.heatmap,Smilies nach Wochentag und Uhrzeit,Smilies by Weekday and Hour
+183,plot.smilies.splitbar,Smilies nach Absender,Smilies by sender
+184,plot.emoji.cumsum,Emojis (kumuliert),Cumulative emoji
+185,plot.emoji.heatmap,Emojis nach Wochentag und Uhrzeit,Emoji by weekday and hour
+186,plot.emoji.splitbar,Emojis nach Absender,Emoji by sender
+187,plot.reply.replytime,Zeit bis zur eigenen Antwort,Time to reply by sender
+188,plot.reply.reactiontime,Wartezeit auf eine Antwort,Time until response by sender
+189,plot.reply,log(Minuten + 1),log(minutes + 1)
+190,plot.date,Datum,Time
+191,plot.hour,Uhrzeit,Hour
+192,plot.links,Links,Total Links Sent
+193,plot.smilies,Smilies,Total Smilies Sent
+194,plot.emoji,Emojis,Emoji sent
+195,plot.links.fill,Links,Number of Links
+196,plot.smilies.fill,Smilies,Number of Smilies
+197,plot.emoji.fill,Emoji,Emoji
+198,plot.links.count,Anzahl,Links
+199,plot.smilies.count,Anzahl,Smilies
+200,plot.emoji.count,Anzahl,Occurrences
+201,senderPrivacy,In der Datenspende werden alle Namen durch Pseudonyme ersetzt. Die Zuordnung zu den tatsächlichen Namen ist ausschließlich auf Ihrem Gerät sichtbar.,All names have already been replaced with pseudonyms. The link between pseudonyms and real names is visible only on your device.
+202,local.title,Ihr Chatverlauf,Your chat history
+203,NA,,
+204,local.rows,"Markieren Sie die Zeilen, die Sie aus Ihrer Auswahl entfernen möchten, und wählen Sie „Markierte Zeilen ausschließen“. Die Suche ändert nur die Ansicht.",Select the rows you want to remove from your selection and choose “Exclude selected rows”. Searching only changes what you see.
+205,local.heading,Auswertung,Analysis
+206,local.analysis,"Die Diagramme beziehen sich auf den gesamten Chat, unabhängig von Ihrer Auswahl für den Download.",The charts show the entire chat regardless of what you select for download.
+207,local.action,Auswertung anzeigen,View analysis
+208,oneRow,{0} Zeile mit folgenden Informationen:,{0} row containing the following information:
+209,confirm.edit,Auswahl ändern,Edit selection
+210,confirm.localTitle,Persönliche Auswertung,Personal analysis
+211,confirm.back,Zurück,Back
+212,confirm.start,Auswertung starten,Start analysis
+213,plot.timeSuffix,Uhr (%s),(%s)
+214,export.email.title,Per E-Mail an sich selbst schicken,Email the chat to yourself
+215,export.email.attach,Wählen Sie nach „Ohne Medien“ Ihre E-Mail-App aus. WhatsApp fügt den Chatverlauf als Anhang hinzu.,"After choosing “Without media”, select your email app. WhatsApp attaches the chat history to the email."
+216,export.email.send,Geben Sie Ihre eigene E-Mail-Adresse als Empfänger ein und senden Sie die E-Mail ab.,Enter your own email address as the recipient and send the email.
+217,export.email.save,Öffnen Sie die E-Mail auf diesem Gerät und speichern Sie den Anhang. Wählen Sie ihn anschließend in Schritt 3 aus.,Open the email on this device and save the attachment. Then select it in step 3.
+218,NA,,
+219,export.overview,"Öffnen Sie den gewünschten Chat in WhatsApp und wählen Sie „Chat exportieren“. Klicken Sie unten auf „Android“ oder „iPhone“, um die genaue Anleitung für Ihr Smartphone zu sehen.","Open the chat you want to export in WhatsApp and select “Export chat”. Click “Android” or “iPhone” below for detailed instructions for your phone."
+220,zone.label,Zeitzone,Time zone
+221,zone.help,"WhatsApp speichert die Zeitzone nicht zuverlässig. Wählen Sie die Zeitzone, die beim Export auf Ihrem Smartphone eingestellt war.",WhatsApp does not reliably record the time zone. Select the time zone your phone used when you exported the chat.
+222,columns.single,"Wählen Sie mindestens eine Spalte aus, um die Tabelle anzuzeigen.",Select at least one column to see the table.
+223,locale,de,en
+224,admin.title,Studienverwaltung,Study dashboard
+225,admin.refresh,Aktualisieren,Refresh
+226,admin.all,Alle Tabellen herunterladen,Download all tables
+227,admin.updated,Stand,Updated
+228,admin.overview,Übersicht,Overview
+229,admin.Sessions,Sitzungen,Sessions
+230,admin.Donations,Datenspenden,Donations
+231,admin.Configuration,Einstellungen,Configuration
+232,admin.trends,Teilnahme im Zeitverlauf,Participation over time
+233,admin.range,Zeitraum,Date range
+234,admin.interval,Intervall,Interval
+235,admin.day,Täglich,Daily
+236,admin.week,Wöchentlich,Weekly
+237,admin.month,Monatlich,Monthly
+238,admin.mode,Darstellung,Display
+239,admin.counts,Anzahl,Counts
+240,admin.rates,Anteile in Prozent,Conversion rates
+241,admin.cumulative,Kumuliert,Cumulative
+242,admin.funnel,Teilnahme nach Schritt,Participation by stage
+243,admin.cohorts,Jede Person zählt pro Schritt nur einmal. Grundlage sind alle Personen mit Anmeldung im gewählten Zeitraum.,Each person counts once per stage. The denominator is everyone who signed in during the selected period.
+244,admin.Participants,Teilnehmende,Participants
+245,admin.Logins,Logins,Logins
+246,admin.active,Aktive Sitzungen,Active sessions
+247,admin.Stored,Erfolgreiche Spenden,Saved donations
+248,admin.conversion,Anteil der Spendenden,Donation rate
+249,admin.repeats,Mehrfachspendende,Repeat donors
+250,admin.median,Sitzungsdauer (Median in Min:Sek),Median session (min:sec)
+251,admin.storage,Größe der Spenden,Donation size
+252,admin.Consent,Einwilligung,Consent
+253,admin.Received,Spende eingegangen,Donation received
+254,admin.Failed,Technische Fehler,Technical errors
+255,admin.pick,Wählen Sie mindestens eine Kennzahl aus.,Select at least one metric.
+256,admin.empty,Keine Logins im gewählten Zeitraum.,No logins in the selected period.
+257,admin.countHelp,"Ereignisse werden dem Tag zugeordnet, an dem sie stattgefunden haben.",Each event counts on the day it occurred.
+258,admin.rateHelp,"Teilnehmende werden dem Tag ihres ersten Logins im gewählten Zeitraum zugeordnet. Spenden aus Sitzungen, die in diesem Zeitraum begonnen haben, zählen auch dann, wenn sie erst nach Mitternacht erfolgen.",Participants are grouped by the day they first logged in during the selected period. Donations from sessions that started in that period count even if they occur after midnight.
+259,admin.durationHelp,Jede Zeile entspricht einer Anmeldung. Die Dauer misst die Verbindungszeit. Bei einem Abbruch ohne bekannte Endzeit bleibt sie leer.,One row per login. Duration measures connection time and stays blank if the connection ended at an unknown time.
+260,admin.duplicates,Doppelte Datenspenden,Duplicate donations
+261,admin.hashHelp,"Jede weitere Spende mit denselben gespendeten Spalten und Werten in derselben Zeilenfolge zählt als Duplikat, auch bei unterschiedlichen Teilnahme-IDs. Spenden ohne Auswahl-Hash bleiben bei der Berechnung des Anteils unberücksichtigt.","Each subsequent donation with the same donated columns and values in the same row order counts as a duplicate, even across participant IDs. The percentage excludes donations without a selection hash."
+262,admin.download,Tabelle herunterladen,Download table
+263,admin.Attempts,Spendenversuche,Donation attempts
+264,admin.Columns,Spalten,Columns
+265,admin.History,Verlauf der Einstellungen,Configuration history
+266,admin.ColumnHistory,Verlauf der Spaltenauswahl,Column configuration history
+267,admin.save,Speicherung aktiviert,Storage enabled
+268,admin.public,Öffentlicher Schlüssel geladen,Public key loaded
+269,admin.browser,Browserdateien vorhanden,Browser files present
+270,admin.yes,Ja,Yes
+271,admin.no,Nein,No
+272,admin.Participant,Teilnehmer-ID,Participant ID
+273,admin.Session,Sitzungs-ID,Session ID
+274,admin.Login,Anmeldung,Login
+275,admin.Logout,Sitzungsende,Session end
+276,admin.Config,Konfigurations-ID,Configuration ID
+277,admin.Duration,Dauer (Sek.),Duration (sec)
+278,admin.Size,Größe (Bytes),Size (bytes)
+279,admin.Status,Status,Status
+280,admin.Filename,Dateiname,Filename
+281,admin.Hash,Verschlüsselte Daten (SHA-512),Encrypted data (SHA-512)
+282,admin.Duplicate,Duplikat,Duplicate
+283,admin.Repeat,Weitere Spende,Repeat donation
+284,admin.Setting,Einstellung,Setting
+285,admin.Value,Wert,Value
+286,admin.Column,WhatsR-Spalte,WhatsR column
+287,admin.SavedAs,Gespeichert als,Saved as
+288,admin.Visible,Sichtbar,Visible
+289,admin.Donatable,Spendbar,Eligible for donation
+290,admin.Preselected,Vorausgewählt,Preselected
+291,admin.Recorded,Erfasst am,Recorded
+292,admin.interrupted,Unterbrochen,Interrupted
+293,admin.completed,Abgeschlossen,Completed
+294,admin.failed,Technischer Fehler,Technical failure
+295,admin.incomplete,Unvollständig,Incomplete
+296,admin.inProgress,Aktiv,Active
+297,admin.savedAt,Gespeichert am,Saved at
+298,admin.receivedAt,Eingegangen am,Received at
+299,admin.statsHelp,Die Kennzahlen oben beziehen sich auf den gesamten aktuellen Erfassungszeitraum. Die Spendenquote umfasst alle Teilnehmenden mit mindestens einer Spende. Der Anteil der Mehrfachspendenden bezieht sich auf alle Spendenden.,The cards above cover the full current monitoring period. The donation rate is the share of participants who donated. Repeat donors are shown as a share of all donors.
+300,monitoringNotice,"Der Studienserver protokolliert Ihre Anmeldung, Ihre Einwilligung, die Verbindungsdauer und das Ergebnis Ihrer Spendenversuche unter Ihrer Studien-ID. Nach Ihrer Einwilligung meldet der Browser technische Fehler, ungültige Dateien und leere Ergebnisse der Einwilligungsprüfung mit festen Codes. Die Meldungen enthalten weder Chatinhalte noch Dateinamen.","The study server records your login, consent, connection time and donation outcomes under your study ID. After you consent, the browser uses fixed codes to report technical errors, invalid files and cases where the consent filter leaves no participants. These reports contain no chat content or filenames."
+301,admin.Failures,Fehlerprotokoll,Error log
+302,admin.Code,Fehler (Code),Error (code)
+303,admin.failedAttempt,Fehlgeschlagen,Failed
+304,admin.RUNTIME_FAILED,Browserumgebung nicht verfügbar,Browser runtime unavailable
+305,admin.PARSING_FAILED,Chat konnte nicht eingelesen werden,Chat processing failed
+306,admin.PREVIEW_FAILED,Vorschau fehlgeschlagen,Preview failed
+307,admin.PREPARATION_FAILED,Spende konnte nicht erstellt werden,Donation preparation failed
+308,admin.DONATION_TOO_LARGE,Spende zu groß,Donation too large
+309,admin.ENCRYPTION_FAILED,Verschlüsselung fehlgeschlagen,Encryption failed
+310,admin.TRANSFER_FAILED,Übergabe an die App fehlgeschlagen,Transfer to the app failed
+311,admin.SAVE_FAILED,Speichern auf dem Server fehlgeschlagen,Server save failed
+312,admin.failureHelp,"Nach Sitzungsende zählt eine gespeicherte Spende als Erfolg, auch nach einem Fehler. Ohne Spende oder gemeldeten Fehler bleibt die Teilnahme unvollständig. Schließen des Fensters, Abstürze und Verbindungsabbrüche lassen sich nicht sicher unterscheiden.","A saved donation counts as a success even after an error. Sessions ending without a donation or a reported error are incomplete. Closing the window, crashes and lost connections cannot be reliably distinguished."
+313,admin.attemptHelp,"Ein Versuch zählt, wenn nach der Bestätigung ein Fehler gemeldet wird oder der Server eine Spende erhält. Fehler beim Einlesen des Chats zählen nicht als Spendenversuche.","An attempt counts when a failure is reported after confirmation or the server receives a donation. Chat processing errors do not count as donation attempts."
+314,donateWaiting,Ihre Datenspende wird verschlüsselt und an den Studienserver gesendet. Bitte lassen Sie dieses Fenster geöffnet.,Your donation is being encrypted and sent to the study server. Please keep this window open.
+315,donateUnknown,"Wir konnten nicht feststellen, ob Ihre Datenspende erfolgreich gespeichert wurde. Bitte versuchen Sie nicht erneut, Ihre Daten zu spenden. Wenden Sie sich bei Fragen an die Studienleitung.","We could not confirm whether your donation was saved. Please do not submit it again. If you have questions, contact the study team."
+316,admin.reset,Speichern und zurücksetzen,Save and reset statistics
+317,admin.resetTitle,Statistik zurücksetzen?,Reset statistics?
+318,admin.resetHelp,"Alle acht Tabellen werden für den gesamten bisherigen Zeitraum auf dem Server gespeichert. Danach beginnt die Statistik bei null. Datenspenden, Antworten auf den Abschlussfragebogen und Studieneinstellungen bleiben unverändert.","All eight tables for the entire current period will be saved on the server. Statistics will then start at zero. Donations, exit questionnaire responses and study settings will stay unchanged."
+319,admin.cancel,Abbrechen,Cancel
+320,admin.resetActive,Es sind noch Teilnehmende angemeldet. Bitte warten Sie bis zum Ende aller aktiven Sitzungen.,Participants are still signed in. Please wait until all active sessions have ended.
+321,admin.resetEmpty,Es gibt noch keine Logins zum Archivieren.,There are no logins to archive yet.
+322,admin.resetChanged,Die Statistik hat sich geändert. Bitte aktualisieren Sie die Ansicht und versuchen Sie es erneut.,Statistics have changed. Refresh the dashboard and try again.
+323,admin.resetFailed,Das Archiv konnte nicht erstellt oder geprüft werden. Die Statistik wurde nicht zurückgesetzt. Bitte prüfen Sie das Serverprotokoll.,The archive or reset could not be completed. Statistics have not been reset. Check the server log.
+324,admin.resetDone,Statistik gespeichert und zurückgesetzt,Statistics saved and reset
+325,admin.resetSaved,Sie können das Archiv jetzt herunterladen. Es bleibt auf dem Server unter folgendem Pfad gespeichert.,You can download the archive now. A copy remains on the server at the path below.
+326,admin.close,Schließen,Close
+327,admin.downloadArchive,Archiv herunterladen,Download archive
+328,admin.FILE_UNSUPPORTED,Dateiformat nicht unterstützt,Unsupported file format
+329,admin.FILE_EMPTY,Datei ist leer,Empty file
+330,admin.FILE_TOO_LARGE,Datei überschreitet die Größenbegrenzung,File exceeds the size limit
+331,admin.CONSENT_FILTER_EMPTY,Keine Teilnehmenden nach der Einwilligungsprüfung,No participants remain after consent filtering
+332,admin.SelectionHash,Auswahl-Hash (SHA-512),Selection hash (SHA-512)
+333,selectionHashNotice,"Um gleiche Datenspenden auch bei unterschiedlichen Personen zu erkennen, erhält der Studienserver zusätzlich einen unverschlüsselten Prüfwert (Hash) der gespendeten Spalten und Werte.",The study server also receives an unencrypted hash of the donated columns and values to identify identical donations across participants.
+334,admin.incompleteStats,Die Statistik und die Downloads sind unvollständig. Folgende Dateien konnten nicht gelesen werden.,Statistics and downloads are incomplete. The following files could not be read.
+335,admin.resetUnreadable,Das Zurücksetzen ist gesperrt. Prüfen Sie die betroffenen Dateien auf dem Server und aktualisieren Sie die Ansicht.,Reset is blocked. Check the affected files on the server and refresh the dashboard.

@@ -1,0 +1,231 @@
+# Runs only in the browser's webR virtual filesystem.
+library(WhatsR)
+# webR ships the time zone database under R's share directory.
+zones <- file.path(R.home("share"), "zoneinfo")
+if (dir.exists(zones)) Sys.setenv(TZDIR = zones)
+options(warn = -1)
+args_local <- function() jsonlite::read_json("/tmp/options.json", simplifyVector = TRUE)
+config <- args_local()
+# Only displayed fields explicitly permitted by the study can be donated.
+safe <- intersect(names(config$labels), names(config$donationNames))
+json <- function(x) as.character(jsonlite::toJSON(x, na = "null", auto_unbox = TRUE))
+
+parse_local <- function() {
+  opt <- args_local()
+  path <- if (opt$zip) "/tmp/input.zip" else "/tmp/input.txt"
+  on.exit(unlink(path))
+  if (endsWith(path, ".zip")) {
+    members <- utils::unzip(path, list = TRUE)
+    transcripts <- grepl("\\.txt$", members$Name, ignore.case = TRUE)
+    stopifnot(sum(transcripts) <= config$maxTranscripts,
+              sum(as.double(members$Length[transcripts])) <= config$maxFileBytes)
+  }
+  consent <- if (is.null(config$consent)) NA_character_ else config$consent
+  if ("tz" %in% names(formals(WhatsR::parse_chat))) {
+    data <- WhatsR::parse_chat(path, anonymize = "add", consent = consent, tz = opt$tz)
+  } else {
+    # The published 1.1.0 used by tools/build.R still returns neutral UTC clocks.
+    stopifnot(is.character(opt$tz), length(opt$tz) == 1L, opt$tz %in% OlsonNames())
+    data <- WhatsR::parse_chat(path, anonymize = "add", consent = consent)
+    data$DateTime <- lubridate::force_tz(data$DateTime, opt$tz, roll_dst = c("NA", "post"))
+    attr(data, "tz") <- opt$tz
+  }
+  stopifnot(all(names(config$labels) %in% names(data)))
+  # Older WhatsR builds can return a matrix whose entries cross message boundaries.
+  stopifnot(is.null(dim(data$Smilies)), length(data$Smilies) == nrow(data))
+  if (!is.list(data$Smilies)) data$Smilies <- I(as.list(data$Smilies))
+  data
+}
+
+participants <- function() {
+  which(!duplicated(chat$Sender) & !is.na(chat$Sender_anon) &
+          chat$Sender != "WhatsApp System Message")
+}
+
+summary_local <- function() {
+  ids <- participants()
+  if (!length(ids)) return(json(list(count = 0)))
+  dates <- format(range(chat$DateTime, na.rm = TRUE), "%Y-%m-%d")
+  json(list(count = nrow(chat), dates = dates, safe = I(safe),
+            people = data.frame(id = ids, name = as.character(chat$Sender[ids]),
+                                alias = as.character(chat$Sender_anon[ids]))))
+}
+
+remaining <- function(opt) setdiff(seq_len(nrow(chat)), opt$removed)
+
+preview <- function() {
+  opt <- args_local()
+  ids <- remaining(opt)
+  columns <- intersect(names(config$labels), opt$columns)
+  display <- function(x) {
+    if (inherits(x, "POSIXt")) return(format(x, "%d.%m.%Y %H:%M:%S"))
+    if (is.list(x)) return(vapply(x, function(y) paste(y[!is.na(y)], collapse = ", "), ""))
+    as.character(x)
+  }
+  if (nzchar(opt$query)) {
+    matches <- rep(FALSE, length(ids))
+    for (col in columns) {
+      matches <- matches | grepl(tolower(opt$query), tolower(display(chat[[col]][ids])), fixed = TRUE)
+    }
+    ids <- ids[matches]
+  }
+  page <- head(ids[seq_along(ids) > opt$offset], opt$limit)
+  cells <- lapply(columns, function(k) I(unname(display(chat[[k]][page]))))
+  json(list(count = length(ids), ids = I(page), cells = unname(cells)))
+}
+
+export_local <- function() {
+  opt <- args_local()
+  if (opt$mode == "full") {
+    result <- chat
+  } else {
+    columns <- intersect(names(config$labels), opt$columns)
+    donating <- opt$mode == "donate"
+    if (donating) columns <- intersect(columns, safe)
+    output_names <- if (donating) config$donationNames else config$labels
+    ids <- remaining(opt)
+    stopifnot(length(columns) > 0L, length(ids) > 0L)
+    # Construct a fresh frame, dropping unused levels, names and parser attributes.
+    result <- data.frame(row.names = seq_along(ids))
+    for (k in columns) {
+      values <- unname(chat[[k]][ids])
+      if (is.factor(values)) values <- droplevels(values)
+      result[[output_names[[k]]]] <- values
+    }
+    if (donating) {
+      stopifnot(opt$donor %in% participants())
+      # Only the named, donated values contribute to duplicate detection.
+      # Normalize factors and drop column attributes before adding metadata.
+      if (isTRUE(opt$hashSelection)) {
+        values <- lapply(result, function(x) if (is.factor(x)) as.character(x) else as.vector(x))
+        saveRDS(values, "/tmp/selection.rds", version = 2, compress = FALSE)
+      }
+      attr(result, "donor") <- as.character(chat$Sender_anon[opt$donor])
+      attr(result, "participant") <- config$participant
+      for (key in c("parsedAt","language","detectedOS","tz")) attr(result, key) <- attr(chat, key)
+      # Only report affected timestamps in the donation's own row order.
+      ambiguous <- attr(chat, "ambiguous_dates", exact = TRUE)
+      if ("DateTime" %in% columns && !is.null(ambiguous)) {
+        ambiguous$rows <- which(ids %in% ambiguous$rows)
+        if (length(ambiguous$rows)) attr(result, "ambiguous_dates") <- ambiguous
+      }
+    }
+  }
+  saveRDS(result, "/tmp/export.rds", version = 2)
+}
+
+# Twemoji graphics by Twitter and contributors, distributed unmodified under CC BY 4.0.
+# https://github.com/jdecked/twemoji/tree/v17.0.2 | https://creativecommons.org/licenses/by/4.0/
+# Keep WhatsR's positions, counts and scales. Only replace its glyph layer.
+emoji_labels <- function(plot) {
+  icons <- readRDS("/tmp/emoji/icons.rds")
+  layer <- which(vapply(plot$layers, function(x) inherits(x$geom, "GeomWhatsREmoji"), logical(1)))
+  stopifnot(length(layer) == 1L)
+  draw <- function(data, panel_params, coord, slot_width, ...) {
+    pos <- coord$transform(data, panel_params)
+    width <- diff(coord$transform(data.frame(x = c(1, 1 + slot_width)), panel_params)$x)
+    size <- grid::unit.pmin(grid::unit(11, "mm"), grid::unit(0.9 * width, "npc"),
+                            grid::unit(0.13, "npc"))
+    marks <- lapply(seq_len(nrow(pos)), function(i) {
+      bytes <- icons[[pos$label[i]]]
+      x <- grid::unit(pos$x[i], "npc")
+      y <- grid::unit(pos$y[i] + 0.01, "npc")
+      grid::rasterGrob(png::readPNG(bytes, native = TRUE), x, y, width = size, height = size,
+                       just = c("centre", "bottom"))
+    })
+    grid::gTree(children = do.call(grid::gList, marks))
+  }
+  original <- plot$layers[[layer]]$geom
+  plot$layers[[layer]]$geom <- ggplot2::ggproto(NULL, original, draw_panel = draw)
+  plot
+}
+
+# Only older WhatsR plots need their UTC bounds converted to the chosen zone.
+chart_period <- function(subtitle, copy, tz, local_clock) {
+  bounds <- strsplit(sub(" [^ ]+$", "", subtitle), " to ", fixed = TRUE)[[1]]
+  times <- as.POSIXct(bounds, format = "%Y-%m-%d %H:%M", tz = "UTC")
+  if (length(times) != 2L || anyNA(times)) return(subtitle)
+  zone <- if (local_clock) "UTC" else tz
+  dates <- format(times, "%d.%m.%Y", tz = zone)
+  clock <- format(times, "%H:%M", tz = zone)
+  first <- paste0(dates[1], ", ", clock[1])
+  last <- if (dates[1] == dates[2]) clock[2] else paste0(dates[2], ", ", clock[2])
+  paste(first, copy[["plot.to"]], last, sub("%s", tz, copy[["plot.timeSuffix"]], fixed = TRUE))
+}
+
+chart_ticks <- function(x) {
+  tz <- attr(chat, "tz")
+  dates <- format(x, "%d.%m.%Y", tz = tz)
+  valid <- dates[!is.na(dates)]
+  if (length(unique(valid)) > 1L && !anyDuplicated(valid)) return(dates)
+  pattern <- if (length(unique(valid)) > 1L) "%d.%m.%Y\n%H:%M" else "%H:%M"
+  ticks <- format(x, pattern, tz = tz)
+  if (anyDuplicated(ticks[!is.na(ticks)])) return(format(x, paste0(pattern, ":%S"), tz = tz))
+  ticks
+}
+
+plot_local <- function() {
+  opt <- args_local()
+  funcs <- list(messages = plot_messages, tokens = plot_tokens, time = plot_tokens_over_time,
+                links = plot_links, smilies = plot_smilies, emoji = plot_emoji, reply = plot_replytimes)
+  args <- list(data = chat, names = as.character(chat$Sender[opt$people]))
+  tz <- attr(chat, "tz")
+  native_zone <- "tz" %in% names(formals(funcs[[opt$kind]]))
+  if (native_zone) {
+    args$tz <- tz
+    # Include the entire last local day, even on clock-change days.
+    days <- as.Date(chat$DateTime, tz = tz)
+    keep <- !is.na(days) & days >= as.Date(opt$start) & days <= as.Date(opt$end)
+    # Keep the full sender list for consistent colours. Plots omit missing times.
+    args$data$DateTime[!keep] <- NA
+  } else {
+    args$starttime <- paste(opt$start, "00:00")
+    args$endtime <- paste(opt$end, "23:59:59")
+    if (opt$style == "heatmap") {
+      # The published 1.1.0 groups heatmaps by UTC hour and weekday.
+      args$data$DateTime <- lubridate::force_tz(chat$DateTime, "UTC")
+    } else {
+      utc <- function(x) format(as.POSIXct(x, tz = tz), "%Y-%m-%d %H:%M:%S", tz = "UTC")
+      args$starttime <- utc(args$starttime)
+      args$endtime <- utc(args$endtime)
+    }
+  }
+  if (opt$kind == "reply") args$type <- opt$style
+  else if (opt$kind != "messages") args$plot <- opt$style
+  if (opt$kind %in% c("links", "smilies", "emoji")) args$min_occur <- opt$minimum
+  # WhatsR prints while constructing each plot. Open the device before calling it.
+  mobile <- isTRUE(opt$mobile)
+  ragg::agg_png("/tmp/chart.png", width = 1350, height = 1050, res = if (mobile) 195 else 144)
+  on.exit(if (grDevices::dev.cur() > 1L) grDevices::dev.off())
+  plot <- do.call(funcs[[opt$kind]], args)
+  if (opt$kind == "emoji" && opt$style == "splitbar") plot <- emoji_labels(plot)
+  label <- function(...) config$copy[[paste("plot", ..., sep = ".")]]
+  title <- label(opt$kind, opt$style)
+  subtitle <- chart_period(plot$labels$subtitle, config$copy, tz, native_zone || opt$style == "heatmap")
+  plot <- plot + ggplot2::labs(title = title, subtitle = subtitle)
+  if (opt$style == "cumsum") {
+    plot <- plot + ggplot2::scale_x_datetime(timezone = tz, labels = chart_ticks,
+                                            breaks = function(x) pretty(x, n = if (mobile) 3 else 5))
+  }
+  if (opt$style == "heatmap") {
+    days <- c("Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday")
+    axis <- plot$scales$get_scales("y")
+    if (!is.null(axis)) axis$labels <- vapply(days, label, character(1))
+    fill <- plot$scales$get_scales("fill")
+    if (!is.null(fill)) fill$name <- if (opt$kind == "time") label("time") else label(opt$kind, "fill")
+  }
+  plot <- plot + switch(opt$style,
+    bar = ggplot2::labs(x = NULL, y = label("messages")),
+    cumsum = ggplot2::labs(x = label("date"),
+                           y = label(opt$kind), colour = label("sender")),
+    heatmap = ggplot2::labs(x = label("hour"), y = NULL),
+    splitbar = ggplot2::labs(x = label("sender"), y = label(opt$kind, "count")),
+    replytime = , reactiontime = ggplot2::labs(y = label("reply"))
+  )
+  if (opt$style == "cumsum" || (opt$style == "splitbar" && opt$kind != "emoji")) {
+    legend <- ggplot2::guide_legend(ncol = if (mobile) 2 else 3, byrow = TRUE)
+    plot <- plot + ggplot2::theme(legend.position = "bottom", legend.title.position = "top") +
+      ggplot2::guides(colour = legend, fill = legend)
+  }
+  print(plot)
+}
