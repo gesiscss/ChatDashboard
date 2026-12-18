@@ -21,19 +21,8 @@ parse_local <- function() {
               sum(as.double(members$Length[transcripts])) <= config$maxFileBytes)
   }
   consent <- if (is.null(config$consent)) NA_character_ else config$consent
-  if ("tz" %in% names(formals(WhatsR::parse_chat))) {
-    data <- WhatsR::parse_chat(path, anonymize = "add", consent = consent, tz = opt$tz)
-  } else {
-    # The published 1.1.0 used by tools/build.R still returns neutral UTC clocks.
-    stopifnot(is.character(opt$tz), length(opt$tz) == 1L, opt$tz %in% OlsonNames())
-    data <- WhatsR::parse_chat(path, anonymize = "add", consent = consent)
-    data$DateTime <- lubridate::force_tz(data$DateTime, opt$tz, roll_dst = c("NA", "post"))
-    attr(data, "tz") <- opt$tz
-  }
+  data <- WhatsR::parse_chat(path, anonymize = "add", consent = consent, tz = opt$tz)
   stopifnot(all(names(config$labels) %in% names(data)))
-  # Older WhatsR builds can return a matrix whose entries cross message boundaries.
-  stopifnot(is.null(dim(data$Smilies)), length(data$Smilies) == nrow(data))
-  if (!is.list(data$Smilies)) data$Smilies <- I(as.list(data$Smilies))
   data
 }
 
@@ -140,14 +129,13 @@ emoji_labels <- function(plot) {
   plot
 }
 
-# Only older WhatsR plots need their UTC bounds converted to the chosen zone.
-chart_period <- function(subtitle, copy, tz, local_clock) {
+# WhatsR already formats the time range in the selected zone.
+chart_period <- function(subtitle, copy, tz) {
   bounds <- strsplit(sub(" [^ ]+$", "", subtitle), " to ", fixed = TRUE)[[1]]
-  times <- as.POSIXct(bounds, format = "%Y-%m-%d %H:%M", tz = "UTC")
-  if (length(times) != 2L || anyNA(times)) return(subtitle)
-  zone <- if (local_clock) "UTC" else tz
-  dates <- format(times, "%d.%m.%Y", tz = zone)
-  clock <- format(times, "%H:%M", tz = zone)
+  dates <- as.Date(bounds, format = "%Y-%m-%d")
+  if (length(dates) != 2L || anyNA(dates)) return(subtitle)
+  dates <- format(dates, "%d.%m.%Y")
+  clock <- substring(bounds, 12, 16)
   first <- paste0(dates[1], ", ", clock[1])
   last <- if (dates[1] == dates[2]) clock[2] else paste0(dates[2], ", ", clock[2])
   paste(first, copy[["plot.to"]], last, sub("%s", tz, copy[["plot.timeSuffix"]], fixed = TRUE))
@@ -168,28 +156,13 @@ plot_local <- function() {
   opt <- args_local()
   funcs <- list(messages = plot_messages, tokens = plot_tokens, time = plot_tokens_over_time,
                 links = plot_links, smilies = plot_smilies, emoji = plot_emoji, reply = plot_replytimes)
-  args <- list(data = chat, names = as.character(chat$Sender[opt$people]))
   tz <- attr(chat, "tz")
-  native_zone <- "tz" %in% names(formals(funcs[[opt$kind]]))
-  if (native_zone) {
-    args$tz <- tz
-    # Include the entire last local day, even on clock-change days.
-    days <- as.Date(chat$DateTime, tz = tz)
-    keep <- !is.na(days) & days >= as.Date(opt$start) & days <= as.Date(opt$end)
-    # Keep the full sender list for consistent colours. Plots omit missing times.
-    args$data$DateTime[!keep] <- NA
-  } else {
-    args$starttime <- paste(opt$start, "00:00")
-    args$endtime <- paste(opt$end, "23:59:59")
-    if (opt$style == "heatmap") {
-      # The published 1.1.0 groups heatmaps by UTC hour and weekday.
-      args$data$DateTime <- lubridate::force_tz(chat$DateTime, "UTC")
-    } else {
-      utc <- function(x) format(as.POSIXct(x, tz = tz), "%Y-%m-%d %H:%M:%S", tz = "UTC")
-      args$starttime <- utc(args$starttime)
-      args$endtime <- utc(args$endtime)
-    }
-  }
+  args <- list(data = chat, names = as.character(chat$Sender[opt$people]), tz = tz)
+  # Include the entire last local day, even on clock-change days.
+  days <- as.Date(chat$DateTime, tz = tz)
+  keep <- !is.na(days) & days >= as.Date(opt$start) & days <= as.Date(opt$end)
+  # Keep the full sender list for consistent colours. Plots omit missing times.
+  args$data$DateTime[!keep] <- NA
   if (opt$kind == "reply") args$type <- opt$style
   else if (opt$kind != "messages") args$plot <- opt$style
   if (opt$kind %in% c("links", "smilies", "emoji")) args$min_occur <- opt$minimum
@@ -201,7 +174,7 @@ plot_local <- function() {
   if (opt$kind == "emoji" && opt$style == "splitbar") plot <- emoji_labels(plot)
   label <- function(...) config$copy[[paste("plot", ..., sep = ".")]]
   title <- label(opt$kind, opt$style)
-  subtitle <- chart_period(plot$labels$subtitle, config$copy, tz, native_zone || opt$style == "heatmap")
+  subtitle <- chart_period(plot$labels$subtitle, config$copy, tz)
   plot <- plot + ggplot2::labs(title = title, subtitle = subtitle)
   if (opt$style == "cumsum") {
     plot <- plot + ggplot2::scale_x_datetime(timezone = tz, labels = chart_ticks,

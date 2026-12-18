@@ -22,7 +22,7 @@ sudo apt install --no-install-recommends \
   libpng-dev libtiff-dev libjpeg-dev libwebp-dev
 ```
 
-**All systems.** Run this block in the R console. It checks for WhatsR and the other required packages. If any are missing, it installs them.
+**All systems.** Run this block in the R console. It installs missing packages and updates WhatsR if you have a version older than 1.1.1.
 
 ```r
 # Packages for ChatDashboard and its browser build
@@ -46,15 +46,18 @@ if (length(missing_packages) > 0) {
   install.packages(missing_packages)
 }
 
-# Install WhatsR if needed
-if (!requireNamespace("WhatsR", quietly = TRUE)) {
+# Install WhatsR 1.1.1 if it is missing or outdated
+if (!"WhatsR" %in% rownames(installed.packages()) ||
+    packageVersion("WhatsR") < "1.1.1") {
   install.packages(
-    "https://github.com/gesiscss/WhatsR/archive/refs/tags/v1.1.0.tar.gz",
+    "https://github.com/gesiscss/WhatsR/archive/refs/tags/v1.1.1.tar.gz",
     repos = NULL,
     type = "source"
   )
 }
 ```
+
+If you updated WhatsR, restart R before continuing.
 
 ## 1.2 Explore a chat in WhatsR
 

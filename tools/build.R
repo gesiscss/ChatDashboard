@@ -47,8 +47,8 @@ build_dashboard <- function() {
   on.exit(setwd(root), add = TRUE, after = FALSE)
   fetch("https://registry.npmjs.org/webr/-/webr-0.6.1.tgz", "webr.tgz",
         "f9b59c8e179f2348110d74c6422f672912ada2df27ce32a902bfb4f3610de89b")
-  fetch("https://api.github.com/repos/gesiscss/WhatsR/tarball/v1.1.0", "source.tar.gz",
-        "1bc42dcff80a7a0f2434bd87e9fc0214ae0a5396d4e4fc97aba66e23f5b0cd94")
+  fetch("https://api.github.com/repos/gesiscss/WhatsR/tarball/v1.1.1", "source.tar.gz",
+        "6fa72bdb335b08caa9988659bfb18e7b2d99aa319db9190ba114679ddec5600f")
   untar("webr.tgz")
   untar("source.tar.gz")
   runtime <- file.path(vendor, "webr")
