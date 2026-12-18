@@ -1,0 +1,205 @@
+main > section::after, .tab-pane::after {content:"";display:table;clear:both}
+[hidden] {display:none!important}
+main {max-width:1680px;margin:auto;padding:4px 0 56px}
+.well,.col-sm-8 > .cd-card {padding:clamp(16px,1.6vw,24px)}
+.col-sm-8 > .cd-card {max-width:none}
+.well {font-size:15px}
+.well .step-title h2 {font-size:clamp(19px,1.5vw,22px);hyphens:auto}
+.well > h3,.well > .step-title:not(:first-child) {
+  margin:20px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+.well h3 {font-size:19px}
+.well .step-title:not(:first-child) {gap:9px}
+.well .step-title:not(:first-child) .step-marker {width:26px;height:26px;font-size:15px}
+.well .help-block {color:var(--muted);margin:0 0 14px}
+.well .form-group:last-child,.well p:last-child {margin-bottom:0}
+.well .btn-continue {margin-top:5px}
+.mobile-hint,#receipt {background:#e2f5eb;border-left:3px solid #21aa69;
+  padding:12px 16px;color:#205443;font-size:15px;border-radius:4px 9px 9px 4px}
+.privacy-note {display:flex;align-items:flex-start;gap:12px;max-width:900px;margin:0 auto 20px;
+  padding:14px 16px;border:1px solid #badfce;border-radius:12px;background:#e7f6ef;
+  color:#164e3d;font-size:15px;line-height:1.55;text-align:left;text-wrap:pretty}
+.privacy-note > i {flex:none;display:grid;place-items:center;width:32px;height:32px;
+  border-radius:50%;background:#c9ebdc;color:var(--pine);font-size:17px}
+.privacy-note > span {align-self:center;overflow-wrap:anywhere;min-width:0}
+.privacy-note b {font-weight:normal}
+#results .well .help-block {white-space:pre-line}
+#results .shiny-date-range-input .control-label {display:contents}
+.action-button,.downloads .btn {white-space:normal;overflow-wrap:anywhere}
+.mobile-hint,#backToSelection {display:none}
+/* Keep the export guide and local file selection in reading order at every width. */
+#choose > ol {list-style:none;padding:0;margin:0}
+#choose p {margin:0 0 8px;text-wrap:balance}
+#file-selection > p:last-of-type {margin:0;font-size:15px;color:var(--muted)}
+#choose a[href="#file-selection"] {text-decoration:underline;text-underline-offset:3px}
+#choose .export-guides {margin:16px 0 0;border:1px solid #b9cfc5;
+  border-radius:var(--radius);background:white}
+#choose details + details {border-top:1px solid var(--line)}
+#choose summary {display:flex;align-items:center;gap:12px;cursor:pointer;
+  padding:12px 16px;font-weight:700;color:var(--pine);border-radius:8px;list-style:none}
+#choose summary::-webkit-details-marker {display:none}
+#choose summary i {width:24px;text-align:center;font-size:21px}
+#choose summary::after {content:"";margin:-4px 3px 0 auto;width:9px;height:9px;
+  border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#choose summary:hover,#choose details[open] summary {background:#e7f6ef}
+#choose details[open] summary::after {transform:rotate(225deg);margin-top:4px}
+#choose details p {padding:12px 16px 4px}
+#choose .email-steps {margin:0;padding-left:20px}
+#choose .email-steps li {padding-left:4px}
+#choose .email-steps li + li {margin-top:8px}
+#choose .email-steps li::marker {color:var(--pine)}
+#choose details img {display:block;border-radius:0 0 9px 9px}
+#choose .file-picker {display:flex;margin:14px 0 12px}
+#choose .zone-picker {margin:18px 0}
+#choose #tz {max-width:100%;width:22em}
+#choose #zone-help {margin:6px 0 0;color:var(--muted);font-size:15px;text-wrap:pretty}
+#choose .btn-file {display:flex;align-items:center;justify-content:center;gap:9px;
+  margin:0;border-radius:8px 0 0 8px;background:var(--pine);border-color:var(--pine)}
+#choose .btn-file:hover {background:#0b513e}
+#choose .btn-file:focus-within {outline:2px solid var(--pine);outline-offset:2px}
+#file {position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+#filename {background:white;text-overflow:ellipsis;min-width:0;flex:1;
+  height:auto;border-left:0;border-radius:0 8px 8px 0}
+#choose #submit,#identify #person_submit {display:block;margin:18px auto 0}
+@media(max-width:480px) {
+  #choose .file-picker {flex-direction:column}
+  #choose .btn-file {border-radius:8px 8px 0 0}
+  #filename {flex:none;border:1px solid #afbfbc;border-top:0;border-radius:0 0 8px 8px}
+  #choose #submit,#identify #person_submit {width:100%}
+}
+
+/* Use the same selected state for single and multiple sender choices. */
+#selection_frame,.checkbox-group-buttons .btn-group-container-sw {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr));
+  gap:9px;width:100%;margin:12px 0;max-height:42vh;overflow:auto;padding:4px}
+
+.btn-group-container-sw::before,.btn-group-container-sw::after,
+.shiny-input-checkboxgroup>br,.shiny-input-checkboxgroup>label:empty {display:none}
+.sender-tile {position:relative;text-align:left;background:white;color:var(--ink);font-weight:700;
+  padding:12px 14px;min-height:48px;overflow-wrap:anywhere;border:1px solid #adbfb9;
+  border-radius:var(--radius);box-shadow:0 1px 2px #203d4610}
+#selection_frame .sender-tile {
+  display:flex;flex-direction:column;justify-content:center;gap:3px;
+  font-size:14px;font-weight:400;color:var(--muted)}
+#selection_frame .sender-tile small {order:-1;font-size:17px;font-weight:700;color:var(--ink)}
+.sender-tile:hover {border-color:var(--pine)}
+.sender-tile[aria-pressed=true] {border-color:var(--pine);background:var(--pine);color:white}
+#selection_frame .sender-tile[aria-pressed=true],
+#selection_frame .sender-tile[aria-pressed=true] small {color:white}
+#selectionCount {font-weight:bold}
+#review .bootstrap-select {max-width:100%}
+#review .bootstrap-select .dropdown-menu {min-width:100%;max-width:100%}
+#review .bootstrap-select li a {white-space:normal}
+#review .action-button {display:block;width:100%;margin-top:8px}
+#review #RestoreRows,.downloads .btn {
+  background:white;color:var(--pine);border-color:#b9cfc5}
+#review #RestoreRows:enabled:hover,.downloads .btn:hover {background:#e7f6ef;border-color:var(--pine)}
+#review .bootstrap-select > .dropdown-toggle {background:white;color:var(--ink);border-color:#b9cfc5}
+#review #notice:empty {display:none}
+#frame {font-size:15px;overflow-wrap:normal}
+#frame .dataTables_scroll {border-radius:var(--radius);overflow:hidden;background:white;
+  box-shadow:var(--shadow);border:1px solid var(--line)}
+#frame table.dataTable th,#frame table.dataTable td {
+  white-space:normal;text-align:center;line-height:1.28;padding:7px 5px;vertical-align:middle}
+#frame table.dataTable thead th {text-wrap:balance;background:#e5efeb;border-color:#b9ccc6}
+#frame table.dataTable td {cursor:pointer;white-space:pre-line;overflow-wrap:break-word;max-width:14ch}
+#frame table.dataTable .private {background:#dce0e1}
+#frame table.dataTable tr.selected td {background:#c2f0d7}
+#frame table.dataTable tr.selected td.private {background:#aec9be}
+#frame .dataTables_scrollBody {height:auto!important;max-height:60vh;min-height:0}
+#frame input,#frame select {background:white;border:1px solid #aebeba;border-radius:7px;padding:6px}
+#frame .dataTables_filter input {max-width:55vw}
+#frame .dataTables_paginate .paginate_button.current {background:white;border:1px solid var(--line);border-radius:7px}
+.downloads {display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+
+#results .nav-tabs {display:flex;flex-wrap:wrap;gap:4px;padding:5px;margin:0 15px 18px;
+  border:1px solid var(--line);border-radius:12px;background:#f9fbfa;box-shadow:var(--shadow)}
+#results .nav-tabs::before,#results .nav-tabs::after {display:none}
+#results .nav-tabs li {margin:0;flex:1 0 auto}
+#results .nav-tabs a {text-align:center;margin:0;padding:10px 12px;border:0;
+  color:var(--pine);font-weight:700;border-radius:8px}
+#results .nav-tabs a:hover {background:#e7f6ef}
+#results .nav-tabs .active a {background:var(--pine);color:white}
+#results .privacy-note {max-width:none}
+#results .shiny-plot-output-parent,#results .shiny-plot-output {
+  width:100%;max-width:900px;height:auto!important;aspect-ratio:9/7;margin:0 auto}
+#results .shiny-plot-output-parent:not(:last-child) {margin-bottom:24px}
+.shiny-plot-output img {width:100%;height:100%;object-fit:contain;background:white;padding:8px;
+  border-radius:var(--radius);box-shadow:var(--shadow)}
+.shiny-plot-output {display:flex;justify-content:center;align-items:center;text-align:center}
+.loading-spinner {position:absolute;top:45%;left:48%;margin:0}
+/* Remove the covered page from the scroll area only while loading. */
+#status:not([hidden]):not(.error) + main {display:none}
+#status {position:fixed;inset:0;z-index:3000;background:var(--paper);color:var(--ink);
+  overscroll-behavior:none;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+  text-wrap:balance;font-size:19px;padding:24px}
+#status:not(.error):before {content:"";width:45px;height:45px;margin-bottom:16px;border:5px solid #badbca;
+  border-top-color:var(--pine);border-radius:50%;animation:waiting 1s linear infinite}
+@keyframes waiting {to {transform:rotate(360deg)}}
+#status.error {position:static;display:block;text-wrap:pretty}
+.sweet-alert {max-height:92vh;overflow-y:auto;top:4vh!important;margin-top:0!important;
+  left:0;right:0;margin-inline:auto;width:min(520px,calc(100% - 24px));
+  background:#f9fbfa;border:1px solid var(--line);border-radius:14px;
+  box-shadow:var(--shadow);font-family:inherit;padding:clamp(16px,3vw,26px)}
+/* This is a confirmation request. The donation hasn't been sent yet. */
+.sweet-alert .sa-icon.sa-success {display:none!important}
+.sweet-alert h2 {margin:0 0 16px;padding-bottom:16px;border-bottom:1px solid var(--line);
+  font-size:clamp(21px,3vw,25px);line-height:1.2;color:var(--ink)}
+.sweet-alert p {color:var(--muted);overflow-wrap:anywhere;font-weight:400;line-height:1.55}
+.donation-summary {display:block;text-align:left;white-space:pre-line}
+.donation-summary strong {display:block;color:var(--ink)}
+.donation-summary > span {display:block;margin-bottom:12px}
+.sweet-alert button {white-space:normal;max-width:100%;border-radius:8px;font-weight:700}
+.sweet-alert button.confirm {background:var(--green)!important;color:#103728}
+.sweet-alert button.cancel {background:#405c66}
+@media(min-height:850px) and (min-width:768px) {
+  .sweet-alert {top:12vh!important;max-height:76vh}
+}
+@media(max-width:767px), (pointer:coarse) {
+  .mobile-hint {display:block}
+  .form-control,.selectize-input input,.dataTables_filter input {font-size:16px}
+}
+@media(max-width:767px) {
+  main {padding-top:0}
+  .privacy-note {gap:10px;padding:12px}
+  .sender-tile {font-size:15px;padding-left:9px}
+  .sweet-alert h2 {font-size:22px}
+  .sweet-alert button {margin:8px 0}
+}
+#selection_frame .sender-tile:only-child {grid-column:1/-1}
+#selection_frame {grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr))}
+
+@media(min-width:768px) {
+  /* Distribute spare height only on short steps. Longer content still scrolls normally. */
+  main:has(> :is(#choose,#identify):not([hidden])) {
+    display:flex;flex-direction:column;min-height:calc(100vh - 82px);padding-bottom:24px}
+  main:has(> :is(#choose,#identify):not([hidden]))::before,
+  main:has(> :is(#choose,#identify):not([hidden]))::after {content:"";flex:1}
+  main:has(> :is(#choose,#identify):not([hidden]))::after {flex:1.5}
+  #status.error:not([hidden]) + main {min-height:0}
+  #results {max-width:1380px;margin:auto}
+  #review,#results {padding-top:clamp(8px,1.5vh,20px)}
+}
+@media(min-width:992px) {
+  #review > .col-sm-8 {float:right}
+  #review > .col-sm-4,#results .tab-pane > .col-sm-4 {width:clamp(340px,31%,390px)}
+  #review > .col-sm-8,#results .tab-pane > .col-sm-8 {width:calc(100% - clamp(340px,31%,390px))}
+}
+@media(max-width:991px) {
+  #review,#results {max-width:800px;margin:auto}
+  #review > .col-sm-8 {margin-bottom:20px}
+  #review > .col-sm-4,#results .tab-pane > .col-sm-4,
+  #review > .col-sm-8,#results .tab-pane > .col-sm-8 {padding:0;width:100%;float:none}
+  #results .nav-tabs {margin:0 0 14px}
+  #results .nav-tabs a {font-size:15px;padding:10px 8px}
+}
+@media(max-width:600px) {
+  .downloads .btn {width:100%}
+  #frame .dataTables_filter input {max-width:48vw}
+  .col-sm-8 > .cd-card {padding:14px 10px}
+  #frame .dataTables_paginate .paginate_button {padding:6px 8px}
+}
+@media(max-width:530px) {
+  #results .nav-tabs li {flex-basis:26%}
+  #results .nav-tabs a {padding-inline:4px}
+}

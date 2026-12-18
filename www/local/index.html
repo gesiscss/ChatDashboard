@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; worker-src 'self' blob:; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>ChatDashboard</title>
+  <link rel="stylesheet" href="../shared/shiny.min.css">
+  <link rel="stylesheet" href="../shinythemes/css/flatly.min.css">
+  <link rel="stylesheet" href="../cd-icons/css/all.min.css">
+  <link rel="stylesheet" href="../cd-widgets/shinyWidgets.min.css">
+  <link rel="stylesheet" href="../cd-widgets/bootstrap-select/css/bootstrap-select.min.css">
+  <link rel="stylesheet" href="../cd-widgets/spinner/spin.css">
+  <link rel="stylesheet" href="../shared/selectize/css/selectize.bootstrap3.css">
+  <link rel="stylesheet" href="../shared/datepicker/css/bootstrap-datepicker3.min.css">
+  <link rel="stylesheet" href="../shared/ionrangeslider/css/ion.rangeSlider.css">
+  <link rel="stylesheet" href="../cd-dt/css/jquery.dataTables.min.css">
+  <link rel="stylesheet" href="../cd-dt/css/jquery.dataTables.extra.css">
+  <link rel="stylesheet" href="../cd-alert/css/sweetalert.min.css">
+  <link rel="stylesheet" href="../appearance.css">
+  <link rel="stylesheet" href="style.css">
+  <!-- Only the visual plugins run here. Never load shiny.js in this document. -->
+  <script src="../shared/jquery.min.js"></script>
+  <script src="../shared/bootstrap/js/bootstrap.min.js"></script>
+  <script src="../cd-dt/js/jquery.dataTables.min.js"></script>
+  <script src="../shared/selectize/js/selectize.min.js"></script>
+  <!-- Shiny's calendar bundle includes the locales and falls back to English. -->
+  <script src="../shared/datepicker/js/bootstrap-datepicker.min.js"></script>
+  <script src="../shared/ionrangeslider/js/ion.rangeSlider.min.js"></script>
+  <script src="../cd-widgets/bootstrap-select/js/bootstrap-select.min.js"></script>
+  <script src="../cd-alert/js/sweetalert.min.js"></script>
+  <script type="module" src="workspace.js?v=selection"></script>
+</head>
+<body>
+  <div id="status" role="status" aria-live="polite" hidden></div>
+  <main></main>
+</body>
+</html>

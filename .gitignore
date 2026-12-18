@@ -1,4 +1,14 @@
 id_rsa
 id_rsa.pub
-/UserData/**
+.Rhistory
+.RData
 README.html
+/Credentials/*
+!/Credentials/credentials.rds
+/study-credentials.rds
+/Monitoring/
+
+/www/local/vendor/
+/researcher-public.pem
+*.key
+*.private.pem
