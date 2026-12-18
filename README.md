@@ -6,7 +6,7 @@
 
 ## Overview
 
-ChatDashboard is a Shiny app for researchers who want to study WhatsApp conversations. Participants open a WhatsApp export (`.txt` or `.zip`) in their browser. [WhatsR](https://github.com/gesiscss/WhatsR) runs there using webR and turns the chat into a table with one row per message or system notice.
+ChatDashboard is a Shiny app for researchers who want to study WhatsApp conversations. Participants open a WhatsApp export (`.txt` or `.zip`) in their browser. [WhatsR](https://github.com/gesiscss/WhatsR) runs there using webR and turns the chat into a table with one row per message or system notice. The original export stays on the participant’s device. [See the privacy and security changes](CHANGELOG.md#privacy-and-security).
 
 By default, ChatDashboard removes all chat columns flagged for personally identifiable information (PII) from the donation. Participants review their donation and choose which rows and columns to share.
 
